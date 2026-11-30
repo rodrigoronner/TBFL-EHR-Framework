@@ -29,13 +29,14 @@ from tbfl_fl import (MLP, get_flat, set_flat, train_fedprox, evaluate, sybil_upd
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def load_federation(csv, n_clients, alpha, seed, cache_dir, val_frac=0.0):
+def load_federation(csv, n_clients, alpha, seed, cache_dir, val_frac=0.0, split='admission'):
     os.makedirs(cache_dir, exist_ok=True)
     val = f'_v{val_frac:g}' if val_frac > 0 else ''
-    path = os.path.join(cache_dir, f'fed_k{n_clients}_a{alpha}_s{seed}{val}.pkl')
+    spl = '_pat' if split == 'patient' else ''
+    path = os.path.join(cache_dir, f'fed_k{n_clients}_a{alpha}_s{seed}{val}{spl}.pkl')
     if os.path.exists(path):
         return pickle.load(open(path, 'rb'))
-    fed = build_federation(csv, n_clients, alpha, seed, val_frac=val_frac)
+    fed = build_federation(csv, n_clients, alpha, seed, val_frac=val_frac, split=split)
     pickle.dump(fed, open(path, 'wb'))
     return fed
 
@@ -68,6 +69,13 @@ def main():
     ap.add_argument('--per_client', action='store_true',
                     help='avalia o modelo global no teste local de cada cliente')
     ap.add_argument('--account_offset', type=int, default=0)
+    ap.add_argument('--split', default='patient', choices=['patient', 'admission'],
+                    help='patient (R1): partição e splits por paciente; admission: protocolo v2')
+    ap.add_argument('--weighting', default='raw', choices=['raw', 'balanced'],
+                    help='peso n_k do FedAvg: raw = treino local antes do SMOTETomek (R1); '
+                         'balanced = depois do reamostragem (protocolo v2)')
+    ap.add_argument('--declared_size', type=int, default=None,
+                    help='n_k declarado por cada Sybil (padrão: média dos n_k honestos)')
     ap.add_argument('--val_frac', type=float, default=0.0,
                     help='fração do treino de cada cliente reservada para validação (parada antecipada)')
     ap.add_argument('--csv', default=os.path.join(HERE, '..', 'data', 'mortalidade_features.csv'))
@@ -82,7 +90,7 @@ def main():
     args = {'local_ep': a.local_ep, 'bs': a.bs, 'lr': a.lr, 'mu': a.mu}
 
     clients, X_test, y_test, names = load_federation(a.csv, a.clients, a.alpha, a.seed, a.cache,
-                                                     a.val_frac)
+                                                     a.val_frac, a.split)
     if a.val_frac > 0:
         X_val = np.concatenate([c['X_val'] for c in clients])
         y_val = np.concatenate([c['y_val'] for c in clients])
@@ -90,8 +98,11 @@ def main():
         c['Xt'] = torch.as_tensor(c['X_train'])
         c['yt'] = torch.as_tensor(c['y_train'])
     n_honest = len(clients)
-    sizes = [len(c['y_train']) for c in clients]
-    claimed = int(np.mean(sizes))  # Sybils declaram o tamanho médio de um cliente honesto
+    sizes_bal = [len(c['y_train']) for c in clients]
+    sizes_raw = [int(c['n_raw']) for c in clients]
+    sizes = sizes_raw if a.weighting == 'raw' else sizes_bal
+    # Sybils declaram, por padrão, o tamanho médio de um cliente honesto (na mesma escala de peso)
+    claimed = a.declared_size if a.declared_size is not None else int(np.mean(sizes))
 
     model = MLP(len(names))
     global_flat = get_flat(model)
@@ -104,15 +115,18 @@ def main():
         chain = Chain(account_offset=a.account_offset)
         honest_addr = chain.pool[:n_honest]
         sybil_addr = chain.pool[n_honest:n_honest + a.sybils]
-        for addr in honest_addr:
-            chain.authorize(addr, 0)
+        for k, addr in enumerate(honest_addr):
+            if chain.authorize(addr, f'hospital-{k}', 0) is None:
+                raise RuntimeError(f'falha ao credenciar o hospital {k}')
 
     div = f'_div{a.sybil_diversity:g}' if a.sybil_diversity > 0 else ''
     rule = f'-{a.rule}' if a.agg == 'tbfl' and a.rule != 'fedavg' else ''
     mode = '_flip' if a.sybil_mode == 'labelflip' else ''
     val = f'_val{a.val_frac:g}' if a.val_frac > 0 else ''
     ins = f'_ins{a.insiders}' if a.insiders > 0 else ''
-    tag = f'{a.agg}{rule}_S{a.sybils}{div}{mode}{ins}{val}_seed{a.seed}'
+    dec = f'_decl{a.declared_size}' if a.declared_size is not None else ''
+    proto = '' if (a.split, a.weighting) == ('patient', 'raw') else f'_{a.split[:3]}-{a.weighting[:3]}'
+    tag = f'{a.agg}{rule}_S{a.sybils}{div}{mode}{ins}{dec}{val}{proto}_seed{a.seed}'
     # Insiders: os maiores clientes honestos, credenciados, que envenenam a própria atualização
     insiders = set(sorted(range(n_honest), key=lambda k: -sizes[k])[:a.insiders])
     fg_history = {}
@@ -122,6 +136,11 @@ def main():
     for r in range(1, a.rounds + 1):
         updates, weights, ids, train_t, chain_t = [], [], [], [], []
         n_mismatch = 0
+        attacking = a.sybils > 0 and r >= a.attack_start
+        if chain is not None:
+            n_tx = n_honest + (a.sybils if attacking else 0)
+            if chain.open_round(r, expected_tx=n_tx) is None:
+                raise RuntimeError(f'falha ao abrir a rodada {r}')
         for k, c in enumerate(clients):
             local = MLP(len(names))
             set_flat(local, global_flat)
@@ -131,19 +150,18 @@ def main():
             train_t.append(time.perf_counter() - t0)
             if chain is not None:
                 t1 = time.perf_counter()
-                rcpt = chain.submit(honest_addr[k], w, r)
+                rcpt = chain.submit(honest_addr[k], w, r, sizes[k])
                 chain_t.append(time.perf_counter() - t1)
                 if rcpt is None:
                     continue
                 # O agregador só usa a atualização se ela corresponder ao compromisso admitido
-                if not chain.verify(rcpt, honest_addr[k], w):
+                if not chain.verify(rcpt, honest_addr[k], w, r, sizes[k]):
                     n_mismatch += 1
                     continue
             updates.append(w)
             weights.append(sizes[k])
             ids.append(k)
 
-        attacking = a.sybils > 0 and r >= a.attack_start
         n_rejected = 0
         if attacking:
             if a.sybil_mode == 'labelflip':
@@ -162,9 +180,9 @@ def main():
             for j, v in enumerate(syb):
                 if chain is not None:
                     if r == a.attack_start:
-                        chain.self_authorize(sybil_addr[j], r)
-                    rcpt = chain.submit(sybil_addr[j], v, r, kind='sybil_submit')
-                    if rcpt is None or not chain.verify(rcpt, sybil_addr[j], v):
+                        chain.self_authorize(sybil_addr[j], f'sybil-{j}', r)
+                    rcpt = chain.submit(sybil_addr[j], v, r, claimed, kind='sybil_submit')
+                    if rcpt is None or not chain.verify(rcpt, sybil_addr[j], v, r, claimed):
                         n_rejected += 1
                         continue
                 updates.append(v)
@@ -228,7 +246,13 @@ def main():
     if chain is not None:
         pd.DataFrame(chain.log).to_csv(os.path.join(a.out, f'{tag}_chain.csv'), index=False)
     torch.save(model.state_dict(), os.path.join(a.out, f'{tag}_model.pt'))
-    meta = vars(a) | {'features': names, 'client_sizes_balanced': sizes,
+    w_raw = np.asarray(sizes_raw, float) / sum(sizes_raw)
+    w_bal = np.asarray(sizes_bal, float) / sum(sizes_bal)
+    meta = vars(a) | {'features': names, 'client_sizes_balanced': sizes_bal,
+                      'fedavg_share_raw': w_raw.round(4).tolist(),
+                      'fedavg_share_balanced': w_bal.round(4).tolist(),
+                      'sybil_declared_size': claimed,
+                      'client_patients': [c.get('n_patients') for c in clients],
                       'client_raw': [c['n_raw'] for c in clients],
                       'client_pos_rate_raw': [c['pos_rate_raw'] for c in clients],
                       'test_n': int(len(y_test)), 'test_pos': int(y_test.sum()),

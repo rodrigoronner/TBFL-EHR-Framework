@@ -260,6 +260,50 @@ def main():
         rep['overhead_local'] = {'train_s': summ(t.avg_train_time), 'chain_s': summ(t.avg_chain_time),
                                  'ratio': summ(t.avg_chain_time / t.avg_train_time)}
 
+    # ------------------------------------------------ testnets: cada ataque rejeitado pela regra esperada
+    EXPECTED = {
+        'forged_vc': 'VC: bad issuer signature', 'replayed_vc_other_subject': 'VC: bad issuer signature',
+        'expired_vc': 'VC: expired', 'replayed_vc_same_nonce': 'VC: stale or out-of-order nonce',
+        'replayed_vc_after_revocation': 'VC: stale or out-of-order nonce',
+        'subject_bound_to_other_institution': 'VC: subject bound to another institution',
+        'sybil_submit_no_round': 'round: not the open round', 'sybil_submit': 'access denied',
+        'duplicate_same_round': 'round: institution already committed',
+        'replay_past_round': 'round: not the open round', 'submit_future_round': 'round: not the open round',
+        'late_commitment': 'round: deadline passed', 'submit_after_revocation': 'access denied',
+        'old_key_after_rotation': 'access denied'}
+    MUST_ACCEPT = ['authorize', 'open_round', 'open_round_short', 'submit', 'revoke',
+                   'reissued_vc_after_revocation', 'submit_after_reissue', 'rotate_key', 'new_key_after_rotation']
+    rep['testnets'] = {}
+    for net in ['arbsepolia', 'sepolia']:
+        p = os.path.join(a.res, f'testnet_r1_{net}.csv')
+        if not os.path.exists(p):
+            continue
+        d = pd.read_csv(p)
+        d = d[d['op'] != 'estimate_retry']
+        bad = []
+        for op, msg in EXPECTED.items():
+            rows = d[d['op'] == op]
+            if rows.empty:
+                bad.append(f'{op}: ausente')
+            for _, r in rows.iterrows():
+                if r['accepted'] or msg not in str(r.get('reason', '')):
+                    bad.append(f"{op}: {'aceito' if r['accepted'] else str(r.get('reason', ''))[:70]}")
+        for op in MUST_ACCEPT:
+            rows = d[d['op'] == op]
+            if rows.empty or not rows['accepted'].all():
+                bad.append(f'{op}: legítimo não aceito ou ausente')
+        acc = d[d['accepted']]
+        rr = pd.read_csv(p.replace('.csv', '_rounds.csv'))
+        rep['testnets'][net] = {
+            'attack_cases': len(EXPECTED), 'violations': bad,
+            'gas_median': {k: float(v) for k, v in acc.groupby('op').gas.median().items()},
+            'gas_l1_median': {k: float(v) for k, v in acc.groupby('op').gas_l1.median().items()} if 'gas_l1' in acc else {},
+            'latency_s_median': {k: float(v) for k, v in acc.groupby('op').latency_s.median().items()},
+            'gas_price_gwei_median': float(acc['gas_price_gwei'].median()),
+            'round_time_s': summ(rr['round_time_s']), 'g4_verified': int(rr['g4_verified'].sum()),
+            'g4_total': int(rr['workers'].sum())}
+        print(f'testnet {net}: {len(bad)} violações' + (': ' + '; '.join(bad) if bad else ''))
+
     out = os.path.join(a.res, 'report_r1.json')
     json.dump(rep, open(out, 'w'), indent=1, default=float)
     n = len([f for f in glob.glob(os.path.join(glob.escape(a.res), '*_meta.json'))])

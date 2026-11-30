@@ -178,10 +178,11 @@ def main():
     jobs += [('b', j) for j in base]
     print(f'inicio {time.strftime("%d/%m %H:%M")}: {len(jobs)} jobs, {workers} workers', flush=True)
     with ThreadPoolExecutor(workers) as ex:
+        from concurrent.futures import as_completed
         futs = [ex.submit(run_exp if k == 'e' else run_base, j) for k, j in jobs]
-        for f in futs:
+        for i, f in enumerate(as_completed(futs), 1):     # na ordem de término
             tag, st = f.result()
-            print(f'{time.strftime("%d/%m %H:%M")} {tag}: {st}', flush=True)
+            print(f'{time.strftime("%d/%m %H:%M")} [{i}/{len(futs)}] {tag}: {st}', flush=True)
     print(f'fim {time.strftime("%d/%m %H:%M")}', flush=True)
 
 

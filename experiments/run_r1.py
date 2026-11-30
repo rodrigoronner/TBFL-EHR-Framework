@@ -76,6 +76,10 @@ def blocks():
         add('P1', 'insider_share', ['--agg', 'tbfl', '--insiders', '1', '--insider_attack', 'none',
                                     '--insider_pick', 'median', '--insider_share', '0.5',
                                     '--seed', str(s)] + R50)
+        # Gate seguido da mediana sob Sybils idênticos (composição medida, não inferida)
+        for S in [5, 10, 15]:
+            add('P1', 'gate_median', ['--agg', 'tbfl', '--rule', 'median', '--sybils', str(S),
+                                      '--seed', str(s)] + R50)
     for s in SEEDS:
         # D8 (P2): insiders em conluio com ataques otimizados
         for atk, rule in itertools.product(['alie', 'ipm'], ['fedavg'] + ROBUST):

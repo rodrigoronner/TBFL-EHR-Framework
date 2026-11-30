@@ -179,6 +179,8 @@ def main():
     for r in range(1, a.rounds + 1):
         deadline = net.contract_block() + net.blocks_for(a.round_window_s)
         rc_open = run(issuer, reg.functions.openRound(r, deadline), 'open_round', r)
+        if rc_open is None or rc_open.status != 1:
+            raise RuntimeError(f'a rodada {r} não abriu')
         net.sync_to(rc_open.blockNumber)
         sent = []
         for wk in workers:
@@ -205,8 +207,15 @@ def main():
 
     # ---------------- envio atrasado: rodada com prazo curto
     r = a.rounds + 1
-    deadline = net.contract_block() + 1
-    run(issuer, reg.functions.openRound(r, deadline), 'open_round_short', r)
+    # O prazo curto precisa ainda estar no futuro quando a abertura for incluída (no Sepolia,
+    # a inclusão pode levar vários blocos); amplia a folga até a abertura ser aceita
+    for margin in (3, 6, 12):
+        deadline = net.contract_block() + margin
+        rc = run(issuer, reg.functions.openRound(r, deadline), 'open_round_short', r)
+        if rc is not None and rc.status == 1:
+            break
+    else:
+        raise RuntimeError('não foi possível abrir a rodada de prazo curto')
     t_wait = time.time()
     while net.contract_block() <= deadline and time.time() - t_wait < 600:
         if net.chain_id == 31337:          # nó Hardhat local só mina quando há transação
@@ -216,8 +225,11 @@ def main():
 
     # ---------------- revogação, replay da credencial antiga e recredenciamento
     r += 1
-    run(issuer, reg.functions.openRound(r, net.contract_block() + net.blocks_for(a.round_window_s)),
-        'open_round', r)
+    rc = run(issuer, reg.functions.openRound(r, net.contract_block() + net.blocks_for(a.round_window_s)),
+             'open_round', r)
+    if rc is None or rc.status != 1:
+        raise RuntimeError('a rodada de revogação não abriu')
+    net.sync_to(rc.blockNumber)
     wl = workers[-1]
     rc = run(issuer, reg.functions.revoke(ids[wl.address]), 'revoke', r)
     nonce[ids[wl.address]] += 1

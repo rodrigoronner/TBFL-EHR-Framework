@@ -37,7 +37,7 @@ def commitment(round_idx, sender, n_k, flat_weights):
 
 
 class Chain:
-    def __init__(self, account_offset=0, rpc_url='http://127.0.0.1:8545', round_window=None):
+    def __init__(self, account_offset=0, rpc_url='http://127.0.0.1:8545', round_window=10**6):
         self.w3 = Web3(Web3.HTTPProvider(rpc_url))
         if not self.w3.is_connected():
             raise RuntimeError("Nó Hardhat indisponível em " + rpc_url)
@@ -53,7 +53,12 @@ class Chain:
         rcpt = self.w3.eth.wait_for_transaction_receipt(tx)
         self.contract = self.w3.eth.contract(address=rcpt.contractAddress, abi=art['abi'])
         self.deploy_gas = rcpt.gasUsed
-        self.round_window = round_window  # blocos por rodada; None = calculado em open_round
+        # Prazo da rodada em blocos. Na simulação, vários processos compartilham o mesmo nó e
+        # cada transação mina um bloco, então o prazo é folgado e a rodada termina, na prática,
+        # quando o coordenador abre a seguinte; a rejeição de envios atrasados é testada em
+        # test/FLRegistryRound.test.js e em bench_registry.py. Em implantação real, o prazo
+        # é dimensionado pelo tempo de treino local esperado.
+        self.round_window = round_window
         self.nonce = {}                    # instituição -> último nonce emitido
         self.log = []                      # um registro por tentativa de transação
 
@@ -64,13 +69,13 @@ class Chain:
         try:
             tx = fn.transact({'from': sender})
             rcpt = self.w3.eth.wait_for_transaction_receipt(tx)
-            ok, gas = rcpt.status == 1, rcpt.gasUsed
-        except Exception:
+            ok, gas, reason = rcpt.status == 1, rcpt.gasUsed, ''
+        except Exception as e:
             # Revert detectado na estimativa de gas: a transação não é minerada
-            rcpt, ok, gas = None, False, 0
+            rcpt, ok, gas, reason = None, False, 0, str(e)[:160]
         dt = time.perf_counter() - t0
         self.log.append({'round': round_idx, 'kind': kind, 'sender': sender,
-                         'accepted': ok, 'gas': gas, 'latency_s': dt})
+                         'accepted': ok, 'gas': gas, 'latency_s': dt, 'reason': reason})
         return rcpt if ok else None
 
     def _sign(self, signer, inst, subject, expires_at, nonce):

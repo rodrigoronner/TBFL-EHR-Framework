@@ -147,7 +147,88 @@ def sybil_updates(n_sybils, dim, gen, diversity=0.0):
     return [v + diversity * torch.randn(dim, generator=gen) for _ in range(n_sybils)]
 
 
+def craft_insider_updates(attack, benign, global_flat, n_total, n_mal, ipm_eps=0.5):
+    """
+    Atualizações de insiders credenciados em conluio, calculadas a partir das atualizações
+    benignas da rodada (adversário onisciente: pior caso para a agregação robusta).
+      alie: "A Little Is Enough" (Baruch et al., NeurIPS 2019): Δ = μ − z·σ por coordenada,
+            com z = Φ⁻¹((n − s)/n), s = ⌊n/2 + 1⌋ − m.
+      ipm:  inner-product manipulation (Xie et al., UAI 2020): Δ = −ε·μ.
+    Todas as identidades maliciosas enviam o mesmo vetor.
+    """
+    D = torch.stack([u - global_flat for u in benign])
+    mu = D.mean(0)
+    if attack == 'alie':
+        from scipy.stats import norm
+        s = int(np.floor(n_total / 2 + 1)) - n_mal
+        z = float(norm.ppf((n_total - s) / n_total))
+        delta = mu - z * D.std(0)
+    elif attack == 'ipm':
+        delta = -ipm_eps * mu
+    else:
+        raise ValueError(attack)
+    return [global_flat + delta for _ in range(n_mal)]
+
+
 # ------------------------- Avaliação -------------------------
+
+def ece(y, p, bins=10):
+    """Expected calibration error com 10 faixas de igual frequência."""
+    y = np.asarray(y, float)
+    edges = np.quantile(p, np.linspace(0, 1, bins + 1))
+    idx = np.clip(np.searchsorted(edges, p, side='right') - 1, 0, bins - 1)
+    e = 0.0
+    for b in range(bins):
+        m = idx == b
+        if m.any():
+            e += m.mean() * abs(p[m].mean() - y[m].mean())
+    return float(e)
+
+
+def reliability(y, p, bins=10):
+    """Pontos da curva de calibração (faixas de igual frequência): previsto médio × observado."""
+    y = np.asarray(y, float)
+    edges = np.quantile(p, np.linspace(0, 1, bins + 1))
+    idx = np.clip(np.searchsorted(edges, p, side='right') - 1, 0, bins - 1)
+    return [{'bin': b, 'p_mean': float(p[idx == b].mean()), 'y_rate': float(y[idx == b].mean()),
+             'n': int((idx == b).sum())} for b in range(bins) if (idx == b).any()]
+
+
+@torch.no_grad()
+def logits(model, X):
+    model.eval()
+    return model(torch.as_tensor(X)).squeeze(1).numpy().astype(np.float64)
+
+
+def calibration_report(model, X_val, y_val, X_test, y_test, train_pos_rate):
+    """
+    Calibração do modelo final no teste (prevalência real):
+      raw   probabilidades do modelo (treinado com dados balanceados por SMOTETomek);
+      prior correção analítica do viés do reamostragem: logit − logit(π_treino) + logit(π_real),
+            com π_real estimada na validação (só exige contagens agregadas);
+      platt regressão logística de 2 parâmetros sobre o logit, ajustada na validação.
+    """
+    from sklearn.linear_model import LogisticRegression
+    sig = lambda z: 1 / (1 + np.exp(-z))
+    lg = lambda q: np.log(q / (1 - q))
+    zv, zt = logits(model, X_val), logits(model, X_test)
+    y_val, y_test = np.asarray(y_val).astype(int), np.asarray(y_test).astype(int)
+    pi = y_val.mean()
+    lr = LogisticRegression(C=1e6).fit(zv.reshape(-1, 1), y_val)
+    probs = {'raw': sig(zt),
+             'prior': sig(zt - lg(train_pos_rate) + lg(pi)),
+             'platt': lr.predict_proba(zt.reshape(-1, 1))[:, 1]}
+    out = {'brier_prevalence': float(brier_score_loss(y_test, np.full(len(y_test), pi))),
+           'platt_a': float(lr.coef_[0, 0]), 'platt_b': float(lr.intercept_[0])}
+    curves = {}
+    for k, p in probs.items():
+        out[f'brier_{k}'] = float(brier_score_loss(y_test, p))
+        out[f'ece_{k}'] = ece(y_test, p)
+        out[f'mean_p_{k}'] = float(p.mean())
+        curves[k] = reliability(y_test, p)
+    out['test_pos_rate'] = float(y_test.mean())
+    return out, curves
+
 
 @torch.no_grad()
 def evaluate(model, X, y, threshold=0.5):

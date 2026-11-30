@@ -24,7 +24,8 @@ import torch
 
 from tbfl_data import build_federation
 from tbfl_fl import (MLP, get_flat, set_flat, train_fedprox, evaluate, sybil_updates,
-                     agg_fedavg, agg_median, agg_trimmed_mean, agg_krum, agg_foolsgold, agg_normclip)
+                     agg_fedavg, agg_median, agg_trimmed_mean, agg_krum, agg_foolsgold, agg_normclip,
+                     craft_insider_updates, calibration_report)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -41,6 +42,25 @@ def load_federation(csv, n_clients, alpha, seed, cache_dir, val_frac=0.0, split=
     return fed
 
 
+def make_tag(a):
+    """Nome dos arquivos de saída; usado também por run_r1.py para retomar a grade."""
+    div = f'_div{a.sybil_diversity:g}' if a.sybil_diversity > 0 else ''
+    rule = f'-{a.rule}' if a.agg == 'tbfl' and a.rule != 'fedavg' else ''
+    mode = '_flip' if a.sybil_mode == 'labelflip' else ''
+    val = f'_val{a.val_frac:g}' if a.val_frac != 0.1 else ''
+    ins = ''
+    if a.insiders > 0:
+        ins = f'_ins{a.insiders}'
+        ins += '' if a.insider_attack == 'labelflip' else f'-{a.insider_attack}'
+        ins += '' if a.insider_attack != 'ipm' else f'{a.ipm_eps:g}'
+        ins += '' if a.insider_pick == 'largest' else f'-{a.insider_pick}'
+        ins += '' if a.insider_share is None else f'-w{a.insider_share:g}'
+    dec = f'_decl{a.declared_size}' if a.declared_size is not None else ''
+    proto = '' if (a.split, a.weighting) == ('patient', 'raw') else f'_{a.split[:3]}-{a.weighting[:3]}'
+    tag = f'{a.agg}{rule}_S{a.sybils}{div}{mode}{ins}{dec}{val}{proto}_seed{a.seed}'
+    return tag
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--agg', default='tbfl',
@@ -51,7 +71,16 @@ def main():
     ap.add_argument('--sybil_mode', default='random', choices=['random', 'labelflip'],
                     help='random = vetor N(0, I); labelflip = treino com rótulos invertidos')
     ap.add_argument('--insiders', type=int, default=0,
-                    help='hospitais credenciados (os maiores) que treinam com rótulos invertidos')
+                    help='hospitais credenciados que se tornam maliciosos a partir de attack_start')
+    ap.add_argument('--insider_attack', default='labelflip', choices=['labelflip', 'alie', 'ipm', 'none'],
+                    help='labelflip = treino com rótulos invertidos; alie/ipm = atualização otimizada '
+                         'em conluio (onisciente); none = honestos, só o peso declarado muda')
+    ap.add_argument('--insider_pick', default='largest', choices=['largest', 'median'],
+                    help='quais hospitais são os insiders (por n_k bruto)')
+    ap.add_argument('--insider_share', type=float, default=None,
+                    help='parcela total do peso FedAvg declarada pelos insiders (ex.: 0.1, 0.3, 0.5); '
+                         'padrão: o próprio n_k')
+    ap.add_argument('--ipm_eps', type=float, default=0.5)
     ap.add_argument('--sybil_samples', type=int, default=5000,
                     help='amostras de treino de cada Sybil no modo labelflip')
     ap.add_argument('--sybils', type=int, default=0)
@@ -76,12 +105,17 @@ def main():
                          'balanced = depois do reamostragem (protocolo v2)')
     ap.add_argument('--declared_size', type=int, default=None,
                     help='n_k declarado por cada Sybil (padrão: média dos n_k honestos)')
-    ap.add_argument('--val_frac', type=float, default=0.0,
-                    help='fração do treino de cada cliente reservada para validação (parada antecipada)')
+    ap.add_argument('--val_frac', type=float, default=0.1,
+                    help='fração do treino de cada cliente reservada para validação, antes do '
+                         'reamostragem (parada antecipada e recalibração); R1: 0.1 em todos os runs')
     ap.add_argument('--csv', default=os.path.join(HERE, '..', 'data', 'mortalidade_features.csv'))
     ap.add_argument('--cache', default=os.environ.get('TBFL_CACHE', os.path.join(HERE, '..', 'data', 'cache')))
     ap.add_argument('--out', default=os.path.join(HERE, '..', 'results'))
+    ap.add_argument('--print_tag', action='store_true', help='só imprime a tag e sai')
     a = ap.parse_args()
+    if a.print_tag:
+        print(make_tag(a))
+        return
 
     torch.set_num_threads(1)
     torch.manual_seed(a.seed)
@@ -119,16 +153,21 @@ def main():
             if chain.authorize(addr, f'hospital-{k}', 0) is None:
                 raise RuntimeError(f'falha ao credenciar o hospital {k}')
 
-    div = f'_div{a.sybil_diversity:g}' if a.sybil_diversity > 0 else ''
-    rule = f'-{a.rule}' if a.agg == 'tbfl' and a.rule != 'fedavg' else ''
-    mode = '_flip' if a.sybil_mode == 'labelflip' else ''
-    val = f'_val{a.val_frac:g}' if a.val_frac > 0 else ''
-    ins = f'_ins{a.insiders}' if a.insiders > 0 else ''
-    dec = f'_decl{a.declared_size}' if a.declared_size is not None else ''
-    proto = '' if (a.split, a.weighting) == ('patient', 'raw') else f'_{a.split[:3]}-{a.weighting[:3]}'
-    tag = f'{a.agg}{rule}_S{a.sybils}{div}{mode}{ins}{dec}{val}{proto}_seed{a.seed}'
-    # Insiders: os maiores clientes honestos, credenciados, que envenenam a própria atualização
-    insiders = set(sorted(range(n_honest), key=lambda k: -sizes[k])[:a.insiders])
+    tag = make_tag(a)
+    # Insiders: hospitais credenciados que envenenam a própria atualização
+    order = sorted(range(n_honest), key=lambda k: -sizes_raw[k])
+    if a.insider_pick == 'median':
+        mid = n_honest // 2 - a.insiders // 2
+        order = order[mid:] + order[:mid]
+    insiders = set(order[:a.insiders])
+    # Peso declarado (n_k) por hospital; com --insider_share, os insiders declaram, juntos,
+    # a parcela pedida do peso total (peso independente da corrupção, R1)
+    declared = list(sizes)
+    if insiders and a.insider_share is not None:
+        others = sum(sizes[k] for k in range(n_honest) if k not in insiders)
+        each = a.insider_share * others / (1 - a.insider_share) / len(insiders)
+        for k in insiders:
+            declared[k] = int(round(each))
     fg_history = {}
     os.makedirs(a.out, exist_ok=True)
     history, client_hist = [], []
@@ -137,29 +176,44 @@ def main():
         updates, weights, ids, train_t, chain_t = [], [], [], [], []
         n_mismatch = 0
         attacking = a.sybils > 0 and r >= a.attack_start
+        insider_on = bool(insiders) and r >= a.attack_start
         if chain is not None:
             n_tx = n_honest + (a.sybils if attacking else 0)
             if chain.open_round(r, expected_tx=n_tx) is None:
                 raise RuntimeError(f'falha ao abrir a rodada {r}')
+        # Fase 1: treino local de todos os hospitais
+        local_w = []
         for k, c in enumerate(clients):
             local = MLP(len(names))
             set_flat(local, global_flat)
             t0 = time.perf_counter()
-            y = 1 - c['yt'] if k in insiders and r >= a.attack_start else c['yt']
-            w = train_fedprox(local, c['Xt'], y, global_flat, args, gen)
+            flip = insider_on and k in insiders and a.insider_attack == 'labelflip'
+            y = 1 - c['yt'] if flip else c['yt']
+            local_w.append(train_fedprox(local, c['Xt'], y, global_flat, args, gen))
             train_t.append(time.perf_counter() - t0)
+        # Fase 2: insiders em conluio substituem a própria atualização (ALIE / IPM)
+        if insider_on and a.insider_attack in ('alie', 'ipm'):
+            benign = [w for k, w in enumerate(local_w) if k not in insiders]
+            crafted = craft_insider_updates(a.insider_attack, benign, global_flat,
+                                            n_honest, len(insiders), a.ipm_eps)
+            for k, w in zip(sorted(insiders), crafted):
+                local_w[k] = w
+        # Fase 3: compromisso on-chain e verificação G4 pelo agregador
+        for k, w in enumerate(local_w):
             if chain is not None:
                 t1 = time.perf_counter()
-                rcpt = chain.submit(honest_addr[k], w, r, sizes[k])
+                rcpt = chain.submit(honest_addr[k], w, r, declared[k])
                 chain_t.append(time.perf_counter() - t1)
                 if rcpt is None:
-                    continue
+                    # Todo hospital credenciado deve ser admitido: rejeição aqui é falha do teste
+                    raise RuntimeError(f'hospital {k} rejeitado na rodada {r}: '
+                                       f'{chain.log[-1]["reason"]}')
                 # O agregador só usa a atualização se ela corresponder ao compromisso admitido
-                if not chain.verify(rcpt, honest_addr[k], w, r, sizes[k]):
+                if not chain.verify(rcpt, honest_addr[k], w, r, declared[k]):
                     n_mismatch += 1
                     continue
             updates.append(w)
-            weights.append(sizes[k])
+            weights.append(declared[k])
             ids.append(k)
 
         n_rejected = 0
@@ -246,12 +300,21 @@ def main():
     if chain is not None:
         pd.DataFrame(chain.log).to_csv(os.path.join(a.out, f'{tag}_chain.csv'), index=False)
     torch.save(model.state_dict(), os.path.join(a.out, f'{tag}_model.pt'))
+    calib = None
+    if a.val_frac > 0:
+        y_bal = np.concatenate([c['y_train'] for c in clients])
+        calib, curves = calibration_report(model, X_val, y_val, X_test, y_test, float(y_bal.mean()))
+        json.dump(curves, open(os.path.join(a.out, f'{tag}_calib.json'), 'w'), indent=1)
     w_raw = np.asarray(sizes_raw, float) / sum(sizes_raw)
     w_bal = np.asarray(sizes_bal, float) / sum(sizes_bal)
     meta = vars(a) | {'features': names, 'client_sizes_balanced': sizes_bal,
                       'fedavg_share_raw': w_raw.round(4).tolist(),
                       'fedavg_share_balanced': w_bal.round(4).tolist(),
                       'sybil_declared_size': claimed,
+                      'declared_sizes': declared, 'insider_ids': sorted(insiders),
+                      'insider_weight_share': (sum(declared[k] for k in insiders) / sum(declared)
+                                               if insiders else 0.0),
+                      'calibration': calib,
                       'client_patients': [c.get('n_patients') for c in clients],
                       'client_raw': [c['n_raw'] for c in clients],
                       'client_pos_rate_raw': [c['pos_rate_raw'] for c in clients],

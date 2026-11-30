@@ -57,6 +57,27 @@ class RNet(Net):
         self.log[-1]['gas_l1'] = int(l1, 16) if isinstance(l1, str) else (l1 or 0)
         return rcpt
 
+    def sync_to(self, block_number, timeout=120):
+        """Espera o RPC (possivelmente balanceado entre nós) mostrar `block_number`."""
+        t = time.time()
+        while self.w3.eth.block_number < block_number and time.time() - t < timeout:
+            time.sleep(1)
+
+    def send_retry(self, acct, txd, tries=8, pause=3):
+        """Envio de uma transação que deve ser aceita: refaz a estimativa se um nó atrasado
+        do RPC público reverter; registra os motivos e falha alto se persistir."""
+        reasons = []
+        for _ in range(tries):
+            h, t0 = self.send(acct, txd)
+            if h is not None:
+                if reasons:
+                    self.log.append({'op': 'estimate_retry', 'accepted': True, 'gas': 0,
+                                     'reason': ' | '.join(reasons), 'contract': '', 'round': None})
+                return h, t0
+            reasons.append(t0)
+            time.sleep(pause)
+        raise RuntimeError(f'envio honesto rejeitado {tries} vezes: {reasons[-1]}')
+
     def contract_block(self):
         b = self.w3.eth.get_block('latest')
         l1 = b.get('l1BlockNumber')
@@ -157,11 +178,12 @@ def main():
     n_k = 1000
     for r in range(1, a.rounds + 1):
         deadline = net.contract_block() + net.blocks_for(a.round_window_s)
-        run(issuer, reg.functions.openRound(r, deadline), 'open_round', r)
+        rc_open = run(issuer, reg.functions.openRound(r, deadline), 'open_round', r)
+        net.sync_to(rc_open.blockNumber)
         sent = []
         for wk in workers:
             w = rng.standard_normal(4225).astype(np.float32).tobytes()
-            h, t0 = net.send(wk, tx(reg.functions.submitUpdate(r, commitment(r, wk.address, n_k, w)), wk))
+            h, t0 = net.send_retry(wk, tx(reg.functions.submitUpdate(r, commitment(r, wk.address, n_k, w)), wk))
             sent.append((h, t0, wk, w))
         t_start = min(t0 for _, t0, _, _ in sent if not isinstance(t0, str))
         ok_g4 = 0

@@ -1,0 +1,97 @@
+contract,op,round,accepted,gas,gas_price_gwei,block,latency_s,tx,gas_l1,reason
+FLRegistryRound,deploy,,True,12766679,1e-08,12245110.0,22.317209005355835,746e8f595e71449b1fae75280295b0fd4b191a7007300e569373560795b34991,0.0,
+FLRegistryRound,authorize,,True,359232,1e-08,12245111.0,8.894737243652344,fcd57897387557564662eb4ce3c83b508b204c08afa6347dfad587706591bdfd,0.0,
+FLRegistryRound,authorize,,True,359208,1e-08,12245112.0,10.559178113937378,53714b4d44b32c006e266593db254f141c9b515eb2f49e61200cb037e13391db,0.0,
+FLRegistryRound,authorize,,True,359232,1e-08,12245113.0,9.730159044265747,5181bb8751ed896d7043df29d44493bf822bf642b425c0e9bb5e395d831ee9c9,0.0,
+FLRegistryRound,authorize,,True,359232,1e-08,12245114.0,21.677902936935425,e5c32d9d7c10ec3327bf8fa1c9094c06d7e43087d071824b37f8d2e8969260dc,0.0,
+FLRegistryRound,authorize,,True,359232,1e-08,12245115.0,9.873180866241455,4a83ad398738b34278364e2f19102724d1216ca03a6c22fd73d892d8d07379d9,0.0,
+FLRegistryRound,forged_vc,,False,0,,,,,,"('execution reverted: VC: bad issuer signature', '0x08c379a000000000000000000000"
+FLRegistryRound,replayed_vc_other_subject,,False,0,,,,,,"('execution reverted: VC: bad issuer signature', '0x08c379a000000000000000000000"
+FLRegistryRound,expired_vc,,False,0,,,,,,"('execution reverted: VC: expired', '0x08c379a0000000000000000000000000000000000"
+FLRegistryRound,replayed_vc_same_nonce,,False,0,,,,,,"('execution reverted: VC: stale or out-of-order nonce', '0x08c379a00000000000000"
+FLRegistryRound,subject_bound_to_other_institution,,False,0,,,,,,"('execution reverted: VC: subject bound to another institution', '0x08c379a00000"
+FLRegistryRound,sybil_submit_no_round,,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,open_round,1.0,True,237977,1e-08,12245118.0,23.502951860427856,9cfbaef1c93c8f8aa1367fcc2b39e664da99d53f3a46cc0b669789f09a905a94,0.0,
+FLRegistryRound,submit,1.0,True,251084,1e-08,12245119.0,11.090121030807495,bbdd5698ba9b88cb8701a6e357c7162b8a7570ca7848440cfcc31f1915988d5a,0.0,
+FLRegistryRound,submit,1.0,True,153164,1e-08,12245119.0,9.529377698898315,39321ba1be4703462c9652d2ccd4d4dbf883bc35d699174c8f59ed9268eb2fd8,0.0,
+FLRegistryRound,submit,1.0,True,153164,1e-08,12245119.0,7.256328821182251,024a6f2c063cf4fb2bf7f92fdd9cc22179ba99944dc0fdaaf7d4c0648f753364,0.0,
+FLRegistryRound,submit,1.0,True,153164,1e-08,12245119.0,5.622905969619751,81e85c71d8fde6147606a456d71f59941921e81e05e20f6ae94552f2b49e785d,0.0,
+FLRegistryRound,submit,1.0,True,153164,1e-08,12245119.0,3.990659713745117,8712aba056f53f0d2e44f042857a04bd0af861c1315bf23b75dc4d0aa4477f44,0.0,
+FLRegistryRound,sybil_submit,1.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,duplicate_same_round,1.0,False,0,,,,,,"('execution reverted: round: institution already committed', '0x08c379a000000000"
+FLRegistryRound,open_round,2.0,True,42137,1e-08,12245120.0,17.24231195449829,67fd88a37497610a3718c31cb226790c31f169ad18f6603fcfc2fc4dfc763b15,0.0,
+FLRegistryRound,submit,2.0,True,153164,1e-08,12245121.0,10.499454975128174,ee9c37b83a155b4b44accdffb14631c2c8c2e3d551c86b16ab7b3c0fd47a070a,0.0,
+FLRegistryRound,submit,2.0,True,153164,1e-08,12245121.0,8.884961128234863,5ea71e67e877ea194201e4415d753efc5dd1f7b32a728783494f0065b4338dcf,0.0,
+FLRegistryRound,submit,2.0,True,153164,1e-08,12245121.0,7.258359670639038,f00d996fde32073b9175626a7b3b6951f84d84893b378cf9b20802846825406d,0.0,
+FLRegistryRound,submit,2.0,True,251072,1e-08,12245121.0,5.618408203125,ff230e4fe41aef88651edf6ffd2ed445383037a16e60320ec326860faaf3f9f8,0.0,
+FLRegistryRound,submit,2.0,True,153164,1e-08,12245121.0,3.9828829765319824,d363595c14a1df4fc13ac482a7e9e27852f14815ac0d4f25e905b2c034c73be1,0.0,
+FLRegistryRound,sybil_submit,2.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,replay_past_round,2.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,submit_future_round,2.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,open_round,3.0,True,42137,1e-08,12245122.0,4.3557939529418945,feea00876f9ae21cffa74289f8c74998865937dbe9c5d166278f0f5a91bf45b1,0.0,
+FLRegistryRound,submit,3.0,True,251084,1e-08,12245123.0,9.55774188041687,dabaf91775a9de29e3de91ac35bee0f956dfa76043612c07d89d96154e65b3f8,0.0,
+FLRegistryRound,submit,3.0,True,153164,1e-08,12245123.0,7.978902101516724,c11052f906e67cab308d1c47ac25bda03a34f8b912d4d4a4fe4d4d54c255144c,0.0,
+FLRegistryRound,submit,3.0,True,153164,1e-08,12245123.0,6.323596000671387,668f4f65517053c95ec242319b05cf53da1cbf47130c8b3db1dc661b69567d59,0.0,
+FLRegistryRound,submit,3.0,True,153152,1e-08,12245123.0,4.726066827774048,6f6dbf950ef7490f14f89b5b17b1ae75abc47a755c36e418e8fd9f128de8da3c,0.0,
+FLRegistryRound,submit,3.0,True,153164,1e-08,12245123.0,3.090390205383301,38760e193a25b0f23027bf5f182f2243a37c4c7ffca858f63d4d565bfee367a8,0.0,
+FLRegistryRound,sybil_submit,3.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,4.0,True,42137,1e-08,12245124.0,7.748102903366089,7bbab0fe1d7ed4b9c03b70d92912125a67f1667d572028c2a669fc5520956bc9,0.0,
+FLRegistryRound,submit,4.0,True,251084,1e-08,12245125.0,9.971590995788574,6fc22eb792daaf7d489a1bed372dec7359b4f5c42f0fe42f2bd82ed107d4e7ca,0.0,
+FLRegistryRound,submit,4.0,True,153164,1e-08,12245125.0,8.367222785949707,1abd67a8883ca1e6b739757677663a569394f2e9f623ae4fb4b07e7af28c7cda,0.0,
+FLRegistryRound,submit,4.0,True,153164,1e-08,12245125.0,6.773854970932007,67e9254ba1131607ffaf696f5361c2e959ecfcadd1c9606b11f51393da6dd7bb,0.0,
+FLRegistryRound,submit,4.0,True,153164,1e-08,12245125.0,5.141782999038696,38e4111f6b765b7a1e231b3b169bb2bc736015463591a2a6075ed36358fc2441,0.0,
+FLRegistryRound,submit,4.0,True,153164,1e-08,12245125.0,3.5396170616149902,795c94b7617616e74846716713e5c082d3091040e1600188a11f186441360ea9,0.0,
+FLRegistryRound,sybil_submit,4.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,5.0,True,42137,1e-08,12245126.0,7.5233542919158936,29cb1eeb643f18f9d9519038a842882ffa9d88caa452bbf38d47dce3297dc394,0.0,
+FLRegistryRound,submit,5.0,True,153164,1e-08,12245127.0,22.063087224960327,177d69d4b789171822948f2d067cb6e1311cbe0f270fd5e3fa47e705d064b028,0.0,
+FLRegistryRound,submit,5.0,True,251084,1e-08,12245127.0,20.02220129966736,fafca49171acef059b9d51c6a8f3d94d6955953f865c629308c1bfacc30d813f,0.0,
+FLRegistryRound,submit,5.0,True,153164,1e-08,12245127.0,18.378102779388428,c76e4b8feefc7129cb2e0fc7995f4e43e149b7e7b762d2b333193c6dff37c6ec,0.0,
+FLRegistryRound,submit,5.0,True,153164,1e-08,12245127.0,16.661237955093384,e889bff5689705a748227f2726664f6be36bb526df38bc1b1dbc0dec603ec88a,0.0,
+FLRegistryRound,submit,5.0,True,153164,1e-08,12245127.0,15.069063901901245,7c0ec4eefc2b62dcaec82077efb286817a0036aab6b3b9b7a2fe148609e0e404,0.0,
+FLRegistryRound,sybil_submit,5.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,6.0,True,42137,1e-08,12245128.0,7.7907328605651855,e7d642e4db5a1c59f000232c6b76173d377787da1a067841afeca26136224bd3,0.0,
+FLRegistryRound,submit,6.0,True,251084,1e-08,12245129.0,10.540382862091064,a56aa11714d5ab06076be57c34e479f1cb158682501a6da06466c70a57de6e20,0.0,
+FLRegistryRound,submit,6.0,True,153164,1e-08,12245129.0,8.930369138717651,be7130db190e2d76d2788007b5e334608c0a9f51bec1a88293a7ce069d23b697,0.0,
+FLRegistryRound,submit,6.0,True,153164,1e-08,12245129.0,7.1488189697265625,e61bb8e783ea9e71f8a68921c6fb625c7f5a17c89b53d4e68c9c2b54d3dfb819,0.0,
+FLRegistryRound,submit,6.0,True,153164,1e-08,12245129.0,5.13050389289856,23ff9133cd4a885bda4414ef78b61ada80a2c4bbbcfbabf9bd3afc69448e8776,0.0,
+FLRegistryRound,submit,6.0,True,153164,1e-08,12245129.0,3.5028772354125977,268d2877219f1bcd84ac59bf8f6405c2b954805f665f7f2cad8b73b559c3d5f6,0.0,
+FLRegistryRound,sybil_submit,6.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,7.0,True,42137,1e-08,12245130.0,8.178194761276245,4542bd7c52c62308ecbf3cd68078b2ccec80dbb8b1a338bdf2cf58d2f3c09770,0.0,
+FLRegistryRound,submit,7.0,True,251084,1e-08,12245131.0,9.838325023651123,c8ec1aa49073da1993cdb50884800dcb48b916dbf5745ffe92ed9166be31071f,0.0,
+FLRegistryRound,submit,7.0,True,153164,1e-08,12245131.0,8.09866189956665,406f1890a495db71a33f1987b268129098588fef809de9f7cf82ce0c3a415ad1,0.0,
+FLRegistryRound,submit,7.0,True,153164,1e-08,12245131.0,6.309420108795166,2e24901249e26df173379d8bee6f0a0a1f7d6ad9bf6bcb46973a5d734733ba4c,0.0,
+FLRegistryRound,submit,7.0,True,153152,1e-08,12245131.0,4.692137956619263,df93563354b4dbc874bda1b20c26afd224fe60593b45a79f66ae054833cfd20c,0.0,
+FLRegistryRound,submit,7.0,True,153164,1e-08,12245131.0,2.9577062129974365,22415287cecdfe928a57c34595bcb1bbbaa9849d92056bc6298d9ef15b1a6b98,0.0,
+FLRegistryRound,sybil_submit,7.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,8.0,True,42137,1e-08,12245133.0,19.360782861709595,25b8f151e6e1b4cd5cd5940dd7844e0aec66a7f6add7f5ce69f4c937aec396fa,0.0,
+FLRegistryRound,submit,8.0,True,251084,1e-08,12245134.0,10.865930080413818,0614b446911c45aeb649b3909b4630d67fc45a9c45ea6bb33b9ba81e2b3ceaea,0.0,
+FLRegistryRound,submit,8.0,True,153164,1e-08,12245134.0,9.276318788528442,58d62eed6c0ec42aaf611f156ee4c5b86b8d46213ea9894cdebe650745084513,0.0,
+FLRegistryRound,submit,8.0,True,153164,1e-08,12245134.0,7.677803039550781,7d8a2edf107fc9f13c6ce6426d2f1cb673a46ea67b3005f774ba58a8e985b7ad,0.0,
+FLRegistryRound,submit,8.0,True,153164,1e-08,12245134.0,6.083432912826538,c0359dc51b237482d1dafcfa93406227fe10559d91cf90bee3644473881e6868,0.0,
+FLRegistryRound,submit,8.0,True,153164,1e-08,12245134.0,4.54046106338501,8bc861ebd7c817034c0b6ce883d87b6331fab1cc967ab87934543c39c58ec21b,0.0,
+FLRegistryRound,sybil_submit,8.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,9.0,True,42137,1e-08,12245135.0,7.866491079330444,eae2835a16262c5581b77ae9db1c941f28e6175110c6b72206561612bad000c7,0.0,
+FLRegistryRound,submit,9.0,True,153152,1e-08,12245136.0,10.528406143188477,0090127f736bf4db76ac29849b5230822f934148cc940c78d028a04cc7e56530,0.0,
+FLRegistryRound,submit,9.0,True,153152,1e-08,12245136.0,8.992918014526367,160f54217f36ef430e7e0923a8524ec5dca3eb909206dde3c12002ccea5ad4e9,0.0,
+FLRegistryRound,submit,9.0,True,153164,1e-08,12245136.0,7.448892116546631,30e4459555db15cdfe2eb69fa1464432a5e38c5f13a919220ba6dabaeaf4f655,0.0,
+FLRegistryRound,submit,9.0,True,251084,1e-08,12245136.0,5.899226188659668,b1f33da2bae65f72585ccf1374254b982c9e660d94cea2708ea6c14fad2d6eff,0.0,
+FLRegistryRound,submit,9.0,True,153164,1e-08,12245136.0,4.363264083862305,70cb13361ab477acc9d78e0ce4689099f4b2e9f2cd25733210540ef1a9a4a706,0.0,
+FLRegistryRound,sybil_submit,9.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round,10.0,True,42137,1e-08,12245137.0,8.093628883361816,bf029246111aa456bb4ee43533930fc8c64862bab913407466b9a057cccfef1f,0.0,
+FLRegistryRound,submit,10.0,True,153164,1e-08,12245139.0,33.544305086135864,62a8715df4663b9ef8af8e066af0fe8e409e3f519b01e3f37caf85c7fdf21372,0.0,
+FLRegistryRound,submit,10.0,True,251072,1e-08,12245139.0,31.999359369277954,79f41f9779b4180b577acaaa2d67185d0e3ceb1ee150f89739459ea221c662e9,0.0,
+FLRegistryRound,submit,10.0,True,153164,1e-08,12245139.0,30.401328802108765,0b4f70605c16a142d93ab7f1f54dbedb7fa62c3e7e29a0a752232fb63df89ebb,0.0,
+FLRegistryRound,submit,10.0,True,153164,1e-08,12245139.0,28.885985851287842,e3e5a02f2fa8833886b7ac467d59214e1a87bab8a3160bf00195aa063345ca1b,0.0,
+FLRegistryRound,submit,10.0,True,153164,1e-08,12245139.0,26.84955382347107,4dcf869c95ea13900590ff8a7a88df4b4720d50513dfad59eebfdf428c78a114,0.0,
+FLRegistryRound,sybil_submit,10.0,False,0,,,,,,"('execution reverted: access denied: no valid credential', '0x08c379a00000000000"
+FLRegistryRound,open_round_short,11.0,False,19352,1e-08,12245142.0,32.20113205909729,fb9d754d4b60df2b79fc964b4a4726668a1e39bfa2ceec2868ec2515c249902b,0.0,
+FLRegistryRound,late_commitment,11.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,open_round,12.0,False,0,,,,,,"('execution reverted: round: not sequential', '0x08c379a000000000000000000000000"
+FLRegistryRound,revoke,12.0,True,33312,1e-08,12245143.0,18.34042501449585,b3ef3513195ab3000b9cb1ebd930dda7c6140971912b4c4f6506405854a7f301,0.0,
+FLRegistryRound,submit_after_revocation,12.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,replayed_vc_after_revocation,,False,0,,,,,,"('execution reverted: VC: stale or out-of-order nonce', '0x08c379a00000000000000"
+FLRegistryRound,reissued_vc_after_revocation,,True,45509,1e-08,12245144.0,7.561668157577515,b3529bedaf3423aad0d4f85aac8ed4db8979f75ffc6ef16f41454c970cea76fd,0.0,
+FLRegistryRound,submit_after_reissue,12.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,rotate_key,,True,164001,1e-08,12245145.0,8.04181718826294,afecb38947df5d4136879e9043b969db9ca701d91b33b5f4ebf5dd0bb2965469,0.0,
+FLRegistryRound,old_key_after_rotation,12.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"
+FLRegistryRound,new_key_after_rotation,12.0,False,0,,,,,,"('execution reverted: round: not the open round', '0x08c379a00000000000000000000"

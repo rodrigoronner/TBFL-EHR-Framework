@@ -1,0 +1,5 @@
+[median_S5_flip_seed0] R10: AUC=0.8639 AUPRC=0.1626 Rec=0.940 Prec=0.042 agg=15
+[median_S5_flip_seed0] R20: AUC=0.8676 AUPRC=0.1810 Rec=0.901 Prec=0.048 agg=15
+[median_S5_flip_seed0] R30: AUC=0.8626 AUPRC=0.1509 Rec=0.912 Prec=0.045 agg=15
+[median_S5_flip_seed0] R40: AUC=0.8794 AUPRC=0.1873 Rec=0.901 Prec=0.058 agg=15
+[median_S5_flip_seed0] R50: AUC=0.8754 AUPRC=0.1798 Rec=0.875 Prec=0.060 agg=15

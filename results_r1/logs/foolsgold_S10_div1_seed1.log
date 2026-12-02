@@ -1,0 +1,5 @@
+[foolsgold_S10_div1_seed1] R10: AUC=0.5196 AUPRC=0.0248 Rec=0.174 Prec=0.028 agg=20
+[foolsgold_S10_div1_seed1] R20: AUC=0.5957 AUPRC=0.0298 Rec=0.504 Prec=0.031 agg=20
+[foolsgold_S10_div1_seed1] R30: AUC=0.3704 AUPRC=0.0179 Rec=0.007 Prec=0.028 agg=20
+[foolsgold_S10_div1_seed1] R40: AUC=0.4820 AUPRC=0.0208 Rec=0.025 Prec=0.019 agg=20
+[foolsgold_S10_div1_seed1] R50: AUC=0.6804 AUPRC=0.0396 Rec=0.539 Prec=0.040 agg=20

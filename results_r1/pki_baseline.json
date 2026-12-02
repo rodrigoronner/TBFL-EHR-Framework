@@ -1,0 +1,126 @@
+{
+ "scenarios_pki": [
+  [
+   "S1 history rewrite after STH",
+   "detected",
+   "any hospital holding an earlier STH (consistency proof fails)"
+  ],
+  [
+   "S2 split view (equivocation), no gossip",
+   "undetected",
+   "each view is self-consistent; a hospital sees only its own"
+  ],
+  [
+   "S2 split view (equivocation), with STH gossip",
+   "detected",
+   "two signed STHs of equal size and different roots prove misbehaviour"
+  ],
+  [
+   "S3 rule violation (duplicate, revoked sender)",
+   "detected after the fact",
+   "auditor replaying the full log; not prevented: duplicate receipt in round; receipt after logged revocation"
+  ],
+  [
+   "S4 censorship of a valid receipt",
+   "detected by victim only",
+   "victim holds no inclusion proof but cannot prove submission to others"
+  ],
+  [
+   "S5 revocation not yet propagated (CRL period 1 h)",
+   "admitted for up to one CRL period",
+   "staleness bounded by the CRL/OCSP refresh period"
+  ],
+  [
+   "S6 aggregator uses an update outside the log",
+   "undetected",
+   "neither design verifies the aggregation itself (assumption A4)"
+  ]
+ ],
+ "scenarios_tbfl": [
+  [
+   "S1 history rewrite after STH",
+   "prevented",
+   "contract state is final under ledger safety (A3); every node rejects a rewrite"
+  ],
+  [
+   "S2 split view (equivocation), no gossip",
+   "prevented",
+   "single canonical ledger under (A3); no per-member view"
+  ],
+  [
+   "S2 split view (equivocation), with STH gossip",
+   "prevented",
+   "as above"
+  ],
+  [
+   "S3 rule violation (duplicate, revoked sender)",
+   "prevented",
+   "transactions revert: (\"execution reverted: Error: VM Exception while processing t"
+  ],
+  [
+   "S4 censorship of a valid receipt",
+   "prevented unless validators collude",
+   "hospital submits its own transaction; inclusion is public"
+  ],
+  [
+   "S5 revocation not yet propagated (CRL period 1 h)",
+   "prevented",
+   "revocation and submissions are ordered on the same ledger; next block applies"
+  ],
+  [
+   "S6 aggregator uses an update outside the log",
+   "undetected",
+   "neither design verifies the aggregation itself (assumption A4)"
+  ]
+ ],
+ "revocation_pki": {
+  "ocsp_online_ms_median": 0.08064549911068752,
+  "crl_3600s_mean_s": 1800.0,
+  "crl_3600s_worst_s": 3600,
+  "crl_86400s_mean_s": 43200.0,
+  "crl_86400s_worst_s": 86400
+ },
+ "revocation_tbfl": {
+  "local_revoke_then_reject_ms_median": 7.540332997450605,
+  "all_rejected_after_revocation": true,
+  "note": "public networks add one confirmation: see testnet_*.csv (Arbitrum ~1 s, Sepolia ~12 s)"
+ },
+ "cost_pki": [
+  {
+   "clients": 10,
+   "rounds": 20,
+   "client_sign_ms": 0.019790997612290084,
+   "operator_admit_ms": 0.07075000030454248,
+   "aggregator_verify_round_ms": 0.9533539996482432,
+   "auditor_consistency_ms": 0.12747899745590985,
+   "log_bytes_per_round": 9508.35,
+   "cert_der_bytes": 296,
+   "crl_der_bytes": 173,
+   "audit_full_replay_ms": 7.273666997207329
+  },
+  {
+   "clients": 50,
+   "rounds": 20,
+   "client_sign_ms": 0.0195419997908175,
+   "operator_admit_ms": 0.07033299334580079,
+   "aggregator_verify_round_ms": 4.717645490018185,
+   "auditor_consistency_ms": 0.6035830010659993,
+   "log_bytes_per_round": 47623.65,
+   "cert_der_bytes": 297,
+   "crl_der_bytes": 172,
+   "audit_full_replay_ms": 36.382625010446645
+  },
+  {
+   "clients": 100,
+   "rounds": 20,
+   "client_sign_ms": 0.019583007087931037,
+   "operator_admit_ms": 0.07037499744910747,
+   "aggregator_verify_round_ms": 9.484542002610397,
+   "auditor_consistency_ms": 1.2654375022975728,
+   "log_bytes_per_round": 95316.05,
+   "cert_der_bytes": 297,
+   "crl_der_bytes": 172,
+   "audit_full_replay_ms": 73.13204200181644
+  }
+ ]
+}

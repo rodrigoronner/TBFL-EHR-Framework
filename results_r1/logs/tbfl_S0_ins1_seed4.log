@@ -1,0 +1,5 @@
+[tbfl_S0_ins1_seed4] R10: AUC=0.8815 AUPRC=0.1502 Rec=0.903 Prec=0.057 agg=10
+[tbfl_S0_ins1_seed4] R20: AUC=0.8678 AUPRC=0.1195 Rec=0.910 Prec=0.052 agg=10
+[tbfl_S0_ins1_seed4] R30: AUC=0.8682 AUPRC=0.1211 Rec=0.870 Prec=0.061 agg=10
+[tbfl_S0_ins1_seed4] R40: AUC=0.8635 AUPRC=0.1173 Rec=0.873 Prec=0.058 agg=10
+[tbfl_S0_ins1_seed4] R50: AUC=0.8528 AUPRC=0.0958 Rec=0.875 Prec=0.056 agg=10

@@ -1,0 +1,10 @@
+[tbfl_S0_seed4] R10: AUC=0.8941 AUPRC=0.2130 Rec=0.844 Prec=0.078 agg=10
+[tbfl_S0_seed4] R20: AUC=0.8906 AUPRC=0.2055 Rec=0.832 Prec=0.081 agg=10
+[tbfl_S0_seed4] R30: AUC=0.8904 AUPRC=0.2076 Rec=0.802 Prec=0.087 agg=10
+[tbfl_S0_seed4] R40: AUC=0.8889 AUPRC=0.2014 Rec=0.808 Prec=0.087 agg=10
+[tbfl_S0_seed4] R50: AUC=0.8884 AUPRC=0.2000 Rec=0.803 Prec=0.086 agg=10
+[tbfl_S0_seed4] R60: AUC=0.8849 AUPRC=0.1945 Rec=0.782 Prec=0.091 agg=10
+[tbfl_S0_seed4] R70: AUC=0.8830 AUPRC=0.1892 Rec=0.796 Prec=0.085 agg=10
+[tbfl_S0_seed4] R80: AUC=0.8850 AUPRC=0.1904 Rec=0.798 Prec=0.088 agg=10
+[tbfl_S0_seed4] R90: AUC=0.8837 AUPRC=0.1906 Rec=0.780 Prec=0.091 agg=10
+[tbfl_S0_seed4] R100: AUC=0.8827 AUPRC=0.1954 Rec=0.768 Prec=0.095 agg=10

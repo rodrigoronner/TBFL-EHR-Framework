@@ -1,0 +1,18 @@
+{
+ "network": "sepolia",
+ "chain_id": 11155111,
+ "explorer": "https://sepolia.etherscan.io",
+ "issuer": "0x62505571dc34512972B1C0258AAA30e4FbB5cE1C",
+ "workers": [
+  "0xd92Aa88cF9aaF86be2Ee511c5ac61A5F4e0d716B",
+  "0xA869F2b98a389C0E119777f6ef76DE369C03cb7c",
+  "0x2f3fB8e524115B52Fa61D0AfAC970a2275DB1683",
+  "0xFb705c6d05c87a09b9Ee04337fA88Ab96e891324",
+  "0x0D907d7D0d16cEd9A66cAD7501CCC17abc49070B"
+ ],
+ "attacker": "0x3712Ae3D64B2142207c971Bec13661BEF3739004",
+ "rotated_key": "0x34D7A44A9388285D8328BE1a178383D1E3dED895",
+ "FLRegistryRound": "0x16859Bc3A4b5ebA5a5F71AC5aA54aC23B5F54915",
+ "round_window_s": 180,
+ "date": "2026-11-30 15:23 -03"
+}

@@ -1,0 +1,5 @@
+[normclip_S2_seed3] R10: AUC=0.9005 AUPRC=0.2299 Rec=0.856 Prec=0.078 agg=12
+[normclip_S2_seed3] R20: AUC=0.8988 AUPRC=0.2298 Rec=0.835 Prec=0.084 agg=12
+[normclip_S2_seed3] R30: AUC=0.8978 AUPRC=0.2272 Rec=0.839 Prec=0.080 agg=12
+[normclip_S2_seed3] R40: AUC=0.8973 AUPRC=0.2273 Rec=0.828 Prec=0.085 agg=12
+[normclip_S2_seed3] R50: AUC=0.8969 AUPRC=0.2284 Rec=0.832 Prec=0.083 agg=12

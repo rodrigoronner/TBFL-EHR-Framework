@@ -1,0 +1,5 @@
+[foolsgold_S15_seed1] R10: AUC=0.8902 AUPRC=0.2014 Rec=0.823 Prec=0.080 agg=25
+[foolsgold_S15_seed1] R20: AUC=0.8886 AUPRC=0.1985 Rec=0.812 Prec=0.084 agg=25
+[foolsgold_S15_seed1] R30: AUC=0.8858 AUPRC=0.1992 Rec=0.816 Prec=0.079 agg=25
+[foolsgold_S15_seed1] R40: AUC=0.8868 AUPRC=0.1980 Rec=0.784 Prec=0.086 agg=25
+[foolsgold_S15_seed1] R50: AUC=0.8873 AUPRC=0.2007 Rec=0.798 Prec=0.086 agg=25

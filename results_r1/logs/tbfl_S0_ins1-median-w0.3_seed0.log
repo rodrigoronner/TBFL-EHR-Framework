@@ -1,0 +1,5 @@
+[tbfl_S0_ins1-median-w0.3_seed0] R10: AUC=0.8470 AUPRC=0.1249 Rec=0.901 Prec=0.047 agg=10
+[tbfl_S0_ins1-median-w0.3_seed0] R20: AUC=0.8341 AUPRC=0.0913 Rec=0.885 Prec=0.048 agg=10
+[tbfl_S0_ins1-median-w0.3_seed0] R30: AUC=0.8107 AUPRC=0.0713 Rec=0.865 Prec=0.047 agg=10
+[tbfl_S0_ins1-median-w0.3_seed0] R40: AUC=0.8154 AUPRC=0.0743 Rec=0.883 Prec=0.046 agg=10
+[tbfl_S0_ins1-median-w0.3_seed0] R50: AUC=0.8218 AUPRC=0.0844 Rec=0.837 Prec=0.052 agg=10

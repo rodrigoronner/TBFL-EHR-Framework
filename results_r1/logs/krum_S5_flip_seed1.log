@@ -1,0 +1,5 @@
+[krum_S5_flip_seed1] R10: AUC=0.8885 AUPRC=0.1948 Rec=0.809 Prec=0.083 agg=15
+[krum_S5_flip_seed1] R20: AUC=0.8817 AUPRC=0.1960 Rec=0.746 Prec=0.094 agg=15
+[krum_S5_flip_seed1] R30: AUC=0.8829 AUPRC=0.1923 Rec=0.754 Prec=0.092 agg=15
+[krum_S5_flip_seed1] R40: AUC=0.8776 AUPRC=0.1864 Rec=0.798 Prec=0.077 agg=15
+[krum_S5_flip_seed1] R50: AUC=0.8775 AUPRC=0.1869 Rec=0.758 Prec=0.085 agg=15

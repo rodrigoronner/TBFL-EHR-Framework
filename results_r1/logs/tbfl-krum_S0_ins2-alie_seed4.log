@@ -1,0 +1,5 @@
+[tbfl-krum_S0_ins2-alie_seed4] R10: AUC=0.8929 AUPRC=0.1876 Rec=0.873 Prec=0.071 agg=10
+[tbfl-krum_S0_ins2-alie_seed4] R20: AUC=0.8918 AUPRC=0.1939 Rec=0.881 Prec=0.067 agg=10
+[tbfl-krum_S0_ins2-alie_seed4] R30: AUC=0.8923 AUPRC=0.1935 Rec=0.867 Prec=0.073 agg=10
+[tbfl-krum_S0_ins2-alie_seed4] R40: AUC=0.8907 AUPRC=0.1945 Rec=0.857 Prec=0.074 agg=10
+[tbfl-krum_S0_ins2-alie_seed4] R50: AUC=0.8888 AUPRC=0.1876 Rec=0.862 Prec=0.071 agg=10

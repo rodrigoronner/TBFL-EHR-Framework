@@ -1,0 +1,5 @@
+[trimmed_S10_seed3] R10: AUC=0.3849 AUPRC=0.0224 Rec=0.068 Prec=0.042 agg=20
+[trimmed_S10_seed3] R20: AUC=0.5388 AUPRC=0.0276 Rec=0.604 Prec=0.024 agg=20
+[trimmed_S10_seed3] R30: AUC=0.7951 AUPRC=0.0752 Rec=0.955 Prec=0.034 agg=20
+[trimmed_S10_seed3] R40: AUC=0.3762 AUPRC=0.0165 Rec=0.140 Prec=0.013 agg=20
+[trimmed_S10_seed3] R50: AUC=0.7422 AUPRC=0.0579 Rec=0.995 Prec=0.025 agg=20

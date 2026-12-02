@@ -1,0 +1,5 @@
+[fedavg_S5_flip_decl5000_seed3] R10: AUC=0.8992 AUPRC=0.2305 Rec=0.877 Prec=0.072 agg=15
+[fedavg_S5_flip_decl5000_seed3] R20: AUC=0.8950 AUPRC=0.2222 Rec=0.871 Prec=0.072 agg=15
+[fedavg_S5_flip_decl5000_seed3] R30: AUC=0.8933 AUPRC=0.2210 Rec=0.857 Prec=0.073 agg=15
+[fedavg_S5_flip_decl5000_seed3] R40: AUC=0.8942 AUPRC=0.2220 Rec=0.837 Prec=0.080 agg=15
+[fedavg_S5_flip_decl5000_seed3] R50: AUC=0.8948 AUPRC=0.2244 Rec=0.841 Prec=0.078 agg=15

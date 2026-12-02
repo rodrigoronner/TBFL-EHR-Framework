@@ -1,0 +1,5 @@
+[median_S2_seed1] R10: AUC=0.8894 AUPRC=0.2007 Rec=0.850 Prec=0.072 agg=12
+[median_S2_seed1] R20: AUC=0.8876 AUPRC=0.2012 Rec=0.817 Prec=0.078 agg=12
+[median_S2_seed1] R30: AUC=0.8854 AUPRC=0.2000 Rec=0.827 Prec=0.073 agg=12
+[median_S2_seed1] R40: AUC=0.8863 AUPRC=0.1975 Rec=0.795 Prec=0.084 agg=12
+[median_S2_seed1] R50: AUC=0.8873 AUPRC=0.1959 Rec=0.824 Prec=0.078 agg=12

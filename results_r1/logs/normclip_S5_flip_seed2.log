@@ -1,0 +1,5 @@
+[normclip_S5_flip_seed2] R10: AUC=0.8586 AUPRC=0.1477 Rec=0.860 Prec=0.059 agg=15
+[normclip_S5_flip_seed2] R20: AUC=0.7928 AUPRC=0.0621 Rec=0.793 Prec=0.054 agg=15
+[normclip_S5_flip_seed2] R30: AUC=0.7946 AUPRC=0.0710 Rec=0.744 Prec=0.055 agg=15
+[normclip_S5_flip_seed2] R40: AUC=0.7680 AUPRC=0.0736 Rec=0.682 Prec=0.052 agg=15
+[normclip_S5_flip_seed2] R50: AUC=0.7584 AUPRC=0.0692 Rec=0.663 Prec=0.051 agg=15

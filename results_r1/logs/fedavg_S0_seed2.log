@@ -1,0 +1,5 @@
+[fedavg_S0_seed2] R10: AUC=0.8762 AUPRC=0.1916 Rec=0.747 Prec=0.080 agg=10
+[fedavg_S0_seed2] R20: AUC=0.8742 AUPRC=0.1835 Rec=0.710 Prec=0.089 agg=10
+[fedavg_S0_seed2] R30: AUC=0.8710 AUPRC=0.1683 Rec=0.687 Prec=0.094 agg=10
+[fedavg_S0_seed2] R40: AUC=0.8664 AUPRC=0.1587 Rec=0.678 Prec=0.093 agg=10
+[fedavg_S0_seed2] R50: AUC=0.8657 AUPRC=0.1606 Rec=0.668 Prec=0.093 agg=10

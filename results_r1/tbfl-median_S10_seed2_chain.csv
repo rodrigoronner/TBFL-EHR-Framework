@@ -1,0 +1,981 @@
+round,kind,sender,accepted,gas,latency_s,reason
+0,authorize,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,101172,0.3177887499987264,
+0,authorize,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,101160,0.08045687499543419,
+0,authorize,0x100dD58b96152C9d99232920c97a7de1238d3043,True,101172,0.48091883300367044,
+0,authorize,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,101148,0.20471704100054922,
+0,authorize,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,101172,0.5070580000028713,
+0,authorize,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,101172,0.20286599999963073,
+0,authorize,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,101172,0.035064625000813976,
+0,authorize,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,101172,0.15918504200089956,
+0,authorize,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,101172,0.034498083005019,
+0,authorize,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,101172,0.03877829099656083,
+1,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,68037,0.24709529200481484,
+1,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.06635862500115763,
+1,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63920,0.28298137499950826,
+1,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.1765534580044914,
+1,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.02952962500421563,
+1,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.14854545800335472,
+1,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.07762495899805799,
+1,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.038874500001838896,
+1,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.28479904100095155,
+1,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.031202666999888606,
+1,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.03886899999633897,
+2,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.14828570799727459,
+2,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.39182425000035437,
+2,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.046386041001824196,
+2,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.1765926669977489,
+2,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.1375174579952727,
+2,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.03635858299821848,
+2,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.027997124998364598,
+2,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.07484770799783291,
+2,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.03177154200238874,
+2,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.05176687500352273,
+2,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.17218312499608146,
+3,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.15343870899960166,
+3,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.2565634589991532,
+3,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.05375008400005754,
+3,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.028951749998668674,
+3,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.027084541994554456,
+3,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.15487179099727655,
+3,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.033364875002007466,
+3,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03532995800196659,
+3,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.05366387499816483,
+3,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.15900854200299364,
+3,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.0322429160005413,
+4,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.30125350000162143,
+4,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.27282737500354415,
+4,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.03330341599939857,
+4,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.02852362499834271,
+4,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.029936291997728404,
+4,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.1471787080008653,
+4,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.03339491699443897,
+4,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.02769566700590076,
+4,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.02683445800357731,
+4,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.035323125004651956,
+4,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.13492695800232468,
+5,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.09198379100416787,
+5,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.12480058400251437,
+5,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.030313582996313926,
+5,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.030440624999755528,
+5,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.04878141699737171,
+5,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.16205908299889416,
+5,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.03172758399887243,
+5,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.04004129199893214,
+5,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.26296737500524614,
+5,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.03455400000530062,
+5,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.0341492500010645,
+6,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.25286558299558237,
+6,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.3601623340000515,
+6,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.05135112500283867,
+6,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.03005608300009044,
+6,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63932,0.02887929099961184,
+6,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.04093766599544324,
+6,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.027671083000313956,
+6,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.02994037499593105,
+6,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.02819287500460632,
+6,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.11507841700222343,
+6,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.3154763339989586,
+7,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.03737829100282397,
+7,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.30817883299459936,
+7,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.19235912500153063,
+7,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.032884792002732866,
+7,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.02989158299897099,
+7,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.13613462500507012,
+7,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.15756749999854947,
+7,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03225991599902045,
+7,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63932,0.02763704099925235,
+7,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.028230291994987056,
+7,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.15126087500539143,
+8,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.03745816600712715,
+8,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.10328974999720231,
+8,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.03472416599834105,
+8,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.06108033400232671,
+8,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63932,0.11311029200442135,
+8,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.02264574999571778,
+8,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.02384258300298825,
+8,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.02240120799979195,
+8,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.019440750002104323,
+8,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.23379758399823913,
+8,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.07186250000086147,
+9,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.17974191699613584,
+9,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.2837385419989005,
+9,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.0464522920010495,
+9,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.04993395799829159,
+9,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.146158291005122,
+9,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.05871037500037346,
+9,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.043840124999405816,
+9,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.10979616699478356,
+9,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.039308334002271295,
+9,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.034808167001756374,
+9,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.03650408300018171,
+10,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.5419787080027163,
+10,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.3842025830017519,
+10,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.03155441700073425,
+10,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.034479624999221414,
+10,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.3533631659956882,
+10,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.522063332995458,
+10,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.22590162500273436,
+10,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.3825621249998221,
+10,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.23407387499901233,
+10,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.36233116600487847,
+10,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.8598804580033175,
+10,sybil_authorize,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.5636921670011361,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.041182042004948016,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.14422287500201492,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.03819958300300641,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.045337208997807465,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.024081707997538615,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.2158525839986396,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.026767333001771476,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.07555637499899603,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.01854812500096159,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.017904832995554898,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.30990979200578295,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.02449504199466901,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.43494229199859546,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.02218587500101421,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.11798041599831777,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.19001437500264728,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.03081154200481251,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+10,sybil_authorize,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.02191191699967021,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'VC: bad issuer signature'"", {'message': ""Error: VM Exceptio"
+10,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.7001354590029223,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.06603691700001946,
+11,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.4384524170018267,
+11,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.0511565420019906,
+11,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.07505433400365291,
+11,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.21456420799950138,
+11,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.06487229100457625,
+11,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.03641687500203261,
+11,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.1403598340039025,
+11,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.05965591700078221,
+11,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.03840150000178255,
+11,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.24665245800133562,
+11,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.23189579099562252,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.21792691700102296,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.20452812500298023,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.18288449999818113,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.2513048750042799,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.230325290998735,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.02500408400373999,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.024732208003115375,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.14528041599987773,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+11,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.03452641700278036,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.15242058300646022,
+12,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.19822254100290593,
+12,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.029385333000391256,
+12,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.028691041996353306,
+12,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.056949166995764244,
+12,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.09083908300090116,
+12,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.27870187500229804,
+12,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63932,0.02736666599957971,
+12,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63932,0.024481374995957594,
+12,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.024781917003565468,
+12,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.15675558399379952,
+12,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.01931233299546875,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.01905587499641115,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.015771457998198457,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.015310167000279762,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.017118124997068662,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.03697245800140081,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.0512239169984241,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.1140780409987201,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.1591973329996108,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+12,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.1516621659975499,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.10498054200434126,
+13,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.17070383299869718,
+13,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.036553249999997206,
+13,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.03440895799576538,
+13,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.148032917000819,
+13,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.06358883299981244,
+13,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.031404791996465065,
+13,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.0665110839981935,
+13,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.23775354200188303,
+13,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.031289666003431194,
+13,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.031197374999464955,
+13,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.019848500000080094,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.05704045799939195,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.16987187499762513,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.05879066600027727,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.02140733299893327,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.017255499995371792,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.01821100000233855,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.020156416998361237,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.0187952909982414,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+13,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.15327604200138012,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.0921979159975308,
+14,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.27796166599728167,
+14,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.025858583001536317,
+14,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.023801167000783607,
+14,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.02846562500053551,
+14,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63920,0.0542348330054665,
+14,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.23388420799892629,
+14,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.02762179199635284,
+14,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63932,0.031230458000209183,
+14,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.03059116600343259,
+14,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.13622829100495437,
+14,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.13961854099761695,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.03397116700216429,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.01540124999883119,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.01627337499667192,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.015294040997105185,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.0235293330042623,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.08772008300002199,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.1564678329959861,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.1877582499946584,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+14,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.21217724999587517,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.07132220899802633,
+15,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.20650333300000057,
+15,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.02955899999506073,
+15,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.02881970800081035,
+15,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.02871812499506632,
+15,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.030245124995417427,
+15,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.02992241599713452,
+15,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.025185833001160063,
+15,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.029399082995951176,
+15,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.06825591700180667,
+15,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.14197783299459843,
+15,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.06819641699985368,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.01737441600562306,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.016687249997630715,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.014322167000500485,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.018199124999227934,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.02029841700277757,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.015256625003530644,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.035242082994955126,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.01654275000328198,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+15,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.020562208999763243,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.04903829199611209,
+16,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.13447050000104355,
+16,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.03656216700619552,
+16,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.17411449999781325,
+16,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.034992291999515146,
+16,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.039842375001171604,
+16,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.1938559170012013,
+16,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03313604099821532,
+16,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.07990162499481812,
+16,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.03143374999490334,
+16,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.13740133300598245,
+16,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.09784887499699835,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.01834408399736276,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.015888707996055018,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.029268708000017796,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.167335334001109,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.020385290998092387,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.017590291005035397,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.020463417000428308,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.1382902080003987,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+16,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.04167333400255302,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.11878020799485967,
+17,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.2013714999993681,
+17,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.0321685829985654,
+17,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.030138458001601975,
+17,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.0271610000054352,
+17,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.08846416699816473,
+17,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.2007925840007374,
+17,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03078845900017768,
+17,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.028295958996750414,
+17,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.028449541998270433,
+17,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.16974970800220035,
+17,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.13701258299988694,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.15674666599807097,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.08300866599893197,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.10065529200073797,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.018813290997059084,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.016846917002112605,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.015189749996352475,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.017187083001772407,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.016350457997759804,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+17,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.014339207999000791,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.045292875001905486,
+18,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.05440249999810476,
+18,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.03272733300400432,
+18,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.02983416600181954,
+18,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.03864475000591483,
+18,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.16543716700107325,
+18,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.15058337499795016,
+18,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03444383399619255,
+18,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.15702937500464031,
+18,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.03614491600455949,
+18,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.02820445800171001,
+18,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.016645458003040403,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.01399525000306312,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.01915841599839041,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.01916604100551922,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.021379792000516318,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.016944666997005697,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.017445833000238054,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.01650241699826438,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.09082625000155531,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+18,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.06793237500096438,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.08107391699741129,
+19,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.37461749999783933,
+19,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.03354741699877195,
+19,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.03399949999584351,
+19,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.13719012499495875,
+19,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.03133700000034878,
+19,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.03363562500453554,
+19,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03508737499942072,
+19,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.13177629099664045,
+19,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.2475819999963278,
+19,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.04481100000703009,
+19,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.017295666999416426,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.01601170899812132,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.015059459001349751,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.015445707998878788,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.014667208000901155,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.16802308399928734,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.12316916699637659,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.021177833994443063,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.02044716599630192,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+19,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.020423540998308454,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.23219220800092444,
+20,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.04785379199893214,
+20,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.028269540998735465,
+20,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.025311459001386538,
+20,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.05732720800006064,
+20,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.03100033300142968,
+20,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.029432666997308843,
+20,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.036185917000693735,
+20,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.03280487500160234,
+20,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.026459291999344714,
+20,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.027664207998896018,
+20,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.08080520899966359,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.1920469159958884,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.01676775000669295,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.01511949999985518,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.014385208000021521,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.014527457999065518,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.015496416999667417,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.015744541997264605,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.01433908400213113,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+20,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.14220429099805187,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.3443442080024397,
+21,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.15027645800000755,
+21,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.029941708999103867,
+21,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.027905333001399413,
+21,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.06780608400003985,
+21,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.10065249999752268,
+21,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.02693145800003549,
+21,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63932,0.02869566699519055,
+21,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.027879583001777064,
+21,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.26199758399889106,
+21,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.035635499996715225,
+21,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.015379666998342145,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.016230999994149897,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.014599374997487757,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.015449083999556024,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.0151589170054649,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.14296195800125133,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.025256165994505864,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.01899391700135311,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.018644583004061133,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+21,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.01590737499645911,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.251160957996035,
+22,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.283620250003878,
+22,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.036410416003491264,
+22,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.028534041994134896,
+22,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.1675471250055125,
+22,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.04572454200388165,
+22,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.02872279199800687,
+22,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.09690358400257537,
+22,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.08230229200125905,
+22,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.026892375004536007,
+22,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.026658499999030028,
+22,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.01709183400089387,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.014684750000014901,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.11470662499777973,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.15549029200337827,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.016869166000105906,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.015495207997446414,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.0148252919971128,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.01488433300255565,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.015107999999599997,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+22,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.014912624996213708,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.3104724169970723,
+23,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.17995120800333098,
+23,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.029773417001706548,
+23,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.030796374994679354,
+23,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.1589531670033466,
+23,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.03530487499665469,
+23,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.03040316700207768,
+23,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.1738326250051614,
+23,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.16218691699759802,
+23,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.031683249995694496,
+23,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.029059624997898936,
+23,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.01850808400195092,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.06128158299543429,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.07507341600285145,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.015733332998934202,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.015197249995253514,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.014568165999662597,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.015951250003126916,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.017721791999065317,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.01723104099801276,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+23,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.1102825829948415,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.11112920799496351,
+24,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.04638191700360039,
+24,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.23263479200250003,
+24,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.4178773750027176,
+24,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63932,0.030185749994416256,
+24,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.027270749997114763,
+24,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.026504374996875413,
+24,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.025781500000448432,
+24,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.22211399999650894,
+24,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.060272208000242244,
+24,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.03013370800181292,
+24,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.014737375000549946,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.013983041993924417,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.01563516700116452,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.06084750000445638,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.1939712919993326,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.15453612499550218,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.018619750000652857,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.015610165995894931,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.018005874997470528,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+24,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.02066200000263052,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.07332458299788414,
+25,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.17187937500420958,
+25,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.02663208300509723,
+25,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.03220045800117077,
+25,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.1710763750015758,
+25,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.03447833400423406,
+25,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.029456250005750917,
+25,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.027770792003138922,
+25,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.1600989170037792,
+25,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.027703583000402432,
+25,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.03034379200107651,
+25,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.017125416998169385,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.014998207996541169,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.17065212500165217,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.10340466700290563,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.01777770800254075,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.01697345799766481,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.017872125004942063,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.014961667002353352,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.018456625002727378,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+25,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.02965133399993647,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.33469712499936577,
+26,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.1523167910054326,
+26,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.20837258400570136,
+26,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.264319042005809,
+26,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.03743991599912988,
+26,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.08658441699662944,
+26,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.052147249996778555,
+26,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.2860082080005668,
+26,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.04138083299767459,
+26,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.035929249999753665,
+26,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.10790904099849286,
+26,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.02420229200652102,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.1392450839994126,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.034297042002435774,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.023929249997308943,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.021103041006426793,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.029150458998628892,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.1433597909999662,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.3064808749986696,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.1110418340031174,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+26,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.02371283300453797,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.20569733400043333,
+27,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.2735451250046026,
+27,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.27480804099468514,
+27,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.0379542499940726,
+27,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.032897541001148056,
+27,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.028320042001723778,
+27,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.05624695799633628,
+27,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.03284499999426771,
+27,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.032239791995380074,
+27,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.20388345899846172,
+27,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.09530316699965624,
+27,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.01941795899620047,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.018517958000302315,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.016335917003743816,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.016102042005513795,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.0429670419980539,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.021100333004142158,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.01707650000025751,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.014628750002884772,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.016122791996167507,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+27,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.014821791999565903,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.02771270900120726,
+28,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.39965625000331784,
+28,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.06021629099996062,
+28,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.03019766599754803,
+28,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.032067749998532236,
+28,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.14273025000147754,
+28,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.02644937500008382,
+28,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.030661791999591514,
+28,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.029551416999311186,
+28,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.1786231670048437,
+28,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.034452041996701155,
+28,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.016019415998016484,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.015471042002900504,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.060805499997513834,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.10774729199329158,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.016070917001343332,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.016536750001250766,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.01706937499693595,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.016627584001980722,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.016821791003167164,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+28,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.02043112499814015,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.04405899999983376,
+29,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.2327463749970775,
+29,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.2320980420045089,
+29,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.15097866599535337,
+29,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.017928500004927628,
+29,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.017473457999585662,
+29,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.0162122499968973,
+29,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.017459832997701596,
+29,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.01685633300076006,
+29,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.016510875000676606,
+29,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.02452958300273167,
+29,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.020437541999854147,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.020325582998339087,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.02120079199812608,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.04455437499564141,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.01140987499820767,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.014490125002339482,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.012782042002072558,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.01276579099794617,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.012992833995667752,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+29,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.011825166002381593,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.035290874999191146,
+30,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.11259808300383156,
+30,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.0227361249999376,
+30,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.020647125005780254,
+30,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.01897754200035706,
+30,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.02370087499730289,
+30,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.016690042000846006,
+30,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63932,0.018922540999483317,
+30,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.11288683300517732,
+30,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.09337162500014529,
+30,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.13514716699864948,
+30,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.11280395900394069,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.09941487500327639,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.07390308399772039,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.009661666997999419,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.009030499997606967,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.009045792001415975,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009310749999713153,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009627999999793246,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009513417004200164,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+30,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009264290994906332,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.019560499997169245,
+31,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81032,0.1906532499997411,
+31,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.07880349999322789,
+31,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.025365166999108624,
+31,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.020292540997616015,
+31,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.021210667000559624,
+31,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.019681958998262417,
+31,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63932,0.023828207995393313,
+31,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.02613112499966519,
+31,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.026227083995763678,
+31,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.027161208003235515,
+31,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.015601582999806851,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.06177445800130954,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.0881013750040438,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.10644820900051855,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.08334141700470354,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.0525048749987036,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.010526750003919005,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009866917003819253,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009270708003896289,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+31,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009969041995645966,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.02428670799417887,
+32,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81032,0.07722466599807376,
+32,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.049924999999348074,
+32,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.05405387499922654,
+32,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.04700591599976178,
+32,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.0426484999989043,
+32,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.19580391600175062,
+32,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.022113291997811757,
+32,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.02230912499362603,
+32,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.022904792000190355,
+32,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.021213125000940636,
+32,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.013356875002500601,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.015396583003166597,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.012897583001176827,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.012803083001927007,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.013741624999966007,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.011831415999040473,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.011693874999764375,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.011553459000424482,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.012360875000013039,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+32,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.012564417003886774,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.37647699999797624,
+33,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.03398425000341376,
+33,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.05159187500248663,
+33,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.050147499998274725,
+33,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.16212258300220128,
+33,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.02870579199952772,
+33,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.0415184580051573,
+33,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.13731212499988033,
+33,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.025794250002945773,
+33,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.023557209002319723,
+33,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.023066666995873675,
+33,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.012668709001445677,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.013209791999543086,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.01463283300108742,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.015443999996932689,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.035736999998334795,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.010903542002779432,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.014994458004366606,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.016017875001125503,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.013449458005197812,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+33,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.059279749999404885,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.019835625003906898,
+34,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.10822962499514688,
+34,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.07598891700035892,
+34,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.019059958998695947,
+34,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.018217832999653183,
+34,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.022138416999951005,
+34,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.017429583000193816,
+34,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.027316749998135492,
+34,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.04009099999530008,
+34,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.021293000005243812,
+34,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.04260870900179725,
+34,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.028995584005315322,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.04156450000300538,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.07819191599992337,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.0413944169995375,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.04903737499989802,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.04098066599544836,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.011583917003008537,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.01091291700140573,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.00958691700361669,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+34,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009460249995754566,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.08797512500314042,
+35,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.024507041998731438,
+35,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.13107033300184412,
+35,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.09669566699449206,
+35,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.045117916000890546,
+35,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.030164208001224324,
+35,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.027355334001185838,
+35,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.024099416994431522,
+35,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.039958667002792936,
+35,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.09879633400123566,
+35,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.03721149999910267,
+35,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.017726917001709808,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.015045457999804057,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.013573750002251472,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.012926958996104077,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.010977249999996275,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.009523458997136913,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.01890020800055936,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.020861167002294678,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.022867334002512507,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+35,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.026719957997556776,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.1390716669993708,
+36,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.022895583999343216,
+36,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.019585250003729016,
+36,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.018965832998219412,
+36,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.017915791999257635,
+36,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.0194088330026716,
+36,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.01852366700040875,
+36,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.025123583000095095,
+36,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.02030775000457652,
+36,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.030678041999635752,
+36,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.023589917000208516,
+36,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.0161091670015594,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.010538041999097914,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.010517750000872184,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.011010875001375098,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.010420375001558568,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.01044216700393008,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.010303165996447206,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.010286292003002018,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009738458000356331,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+36,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.010076541999296751,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.06225724999967497,
+37,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.020921916999213863,
+37,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.020531750000372995,
+37,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.015625416999682784,
+37,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.1626048339967383,
+37,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.10527245800039964,
+37,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.01891737500409363,
+37,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.01665087499713991,
+37,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63932,0.016829416999826208,
+37,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.018659834000573028,
+37,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.019169874998624437,
+37,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.009490249998634681,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.03514820899727056,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.07194354200328235,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.021201957999437582,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.010278542002197355,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.00994029199500801,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.012404333996528294,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009831874995143153,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.011715208005625755,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+37,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.010242834003292955,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.04032704199926229,
+38,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.15283120900130598,
+38,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.1577647079975577,
+38,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.1296461250021821,
+38,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.022098583001934458,
+38,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.018497999997634906,
+38,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.01613833299779799,
+38,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.015946125000482425,
+38,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.015364291000878438,
+38,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.01552770799753489,
+38,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.053964250000717584,
+38,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.06626324999524513,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.02767554099409608,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.00979150000057416,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.011009249996277504,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.013137458998244256,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.009501874999841675,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009878666001895908,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.00935595800547162,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.00937300000077812,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+38,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009546125002088957,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.09666433399979724,
+39,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.11963016699883156,
+39,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63932,0.018988541996804997,
+39,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.01776129100471735,
+39,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.016611915998510085,
+39,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.016316791996359825,
+39,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.017866166999738198,
+39,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.016133124998304993,
+39,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.022701916997903027,
+39,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.14445787500153529,
+39,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.06858916700002737,
+39,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.09842004199890653,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.08384108299651416,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.08820712500164518,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.010006708005676046,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.009458707994781435,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.00908250000065891,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.00906925000163028,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009080583004106302,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.011978332993749063,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+39,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009352667002531234,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.1288547500007553,
+40,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.07976933399913833,
+40,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.05440125000313856,
+40,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.020825125000556,
+40,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.017311124996922445,
+40,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.01993587499600835,
+40,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.016036207998695318,
+40,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.016039417001593392,
+40,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.06614799999806564,
+40,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.07402520799951162,
+40,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.12450075000379002,
+40,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.0790874160011299,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.04351462500198977,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.010304875002475455,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.009609958993678447,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.010232999993604608,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.009671291998529341,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009446874995774124,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009344374993816018,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009250167000573128,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+40,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009596125004463829,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.15292695900279796,
+41,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.10367783299443545,
+41,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.021583834000921343,
+41,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.015901083002972882,
+41,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.016730249997635838,
+41,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.015335707998019643,
+41,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.015527666997513734,
+41,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.014907208002114203,
+41,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.10069370799465105,
+41,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.04377616700367071,
+41,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.020216750002873596,
+41,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.010725457999797072,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.011325041996315122,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.010746500003733672,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.012756999996781815,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.012022542003251147,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.011130250000860542,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.011511791999510024,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.017528625001432374,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.023388458001136314,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+41,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.016725540997867938,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.12920041700272122,
+42,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.14693699999770615,
+42,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.02109208399633644,
+42,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.016258916999504436,
+42,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.01609183300024597,
+42,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.015802791000169236,
+42,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.015478667002753355,
+42,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.01589158300339477,
+42,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.04061070900206687,
+42,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.10633070800395217,
+42,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.021611041003779974,
+42,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.010206541999650653,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.012487332998716738,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.012836166999477427,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.009896124996885192,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.009567082997818943,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.012357583997072652,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.010527917002036702,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.010388832997705322,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.07611062499927357,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+42,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.09815316700405674,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.025857083004666492,
+43,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.02203916700091213,
+43,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.042265290998329874,
+43,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.1072432920045685,
+43,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.02287858399358811,
+43,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.018679833003261592,
+43,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.02024229199741967,
+43,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.020327958998677786,
+43,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.01937470900156768,
+43,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.09498579099454219,
+43,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.15817600000445964,
+43,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.09545858300407417,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.08037154199701035,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.07735754099849146,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.07610650000424357,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.06220320800639456,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.010774750000564381,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009456667001359165,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.010375333004049025,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.012197000003652647,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+43,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009216332997311838,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.14949341700412333,
+44,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.10495095799706178,
+44,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.11779104200104484,
+44,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.04287045800447231,
+44,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.017212249993463047,
+44,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.016686625000147615,
+44,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.016493666000314988,
+44,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.015982166994945146,
+44,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.01620845800061943,
+44,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.08875179100141395,
+44,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.05836441599967657,
+44,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.010021375004725996,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.009780417000001762,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.00937391700426815,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.009775208003702573,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.009362124998006038,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.009377750000567175,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009933166998962406,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.010215333000815008,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009489290998317301,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+44,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.010842499999853317,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.024077874993963633,
+45,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81032,0.1543764169982751,
+45,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.16134216699720128,
+45,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.0817590420047054,
+45,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.015233124999213032,
+45,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.015495082996494602,
+45,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.015367790998425335,
+45,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.015192416001809761,
+45,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.015330417001678143,
+45,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63932,0.015125874997465871,
+45,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.030826624999463093,
+45,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.013754792002146132,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.018545916995208245,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.017343291998258792,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.015487250006117392,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.01726112500182353,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.02076058300008299,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.0703908750001574,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.05358287499984726,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.012429707996489014,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+45,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.010814250003022607,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.1597119170037331,
+46,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.14811475000169594,
+46,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.01898612499644514,
+46,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63932,0.016469624999444932,
+46,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.01594820800528396,
+46,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.015901708000455983,
+46,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.015188958001090214,
+46,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.015232459001708776,
+46,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63932,0.02163375000236556,
+46,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.019860957996570505,
+46,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.020858459000010043,
+46,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.010701250001147855,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.012153832998592407,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.012395083002047613,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.010755625000456348,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.014522500001476146,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.056472624994057696,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.0812210000003688,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.011708209000062197,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.012201625002489891,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+46,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.011817208003776614,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.021707583997340407,
+47,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.08502408299682429,
+47,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.01616562499839347,
+47,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.015951375004078727,
+47,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.016362916001526173,
+47,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.015484582996577956,
+47,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.017111957997258287,
+47,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.015457374996913131,
+47,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.0841172500004177,
+47,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.0665351669958909,
+47,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.016997458005789667,
+47,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.010520458003156818,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.010050707998743746,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.010486790997674689,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.01098358399758581,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.009683875003247522,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.00951016600447474,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.010267124998790678,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009972041996661574,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009653583998442627,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+47,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.010070124997582752,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.1347712920032791,
+48,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.23119595899333945,
+48,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.29319295800087275,
+48,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.0256587909971131,
+48,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63932,0.021886333997827023,
+48,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.020615416004147846,
+48,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63932,0.023514874999818858,
+48,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.4451482500007842,
+48,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.036338916994282044,
+48,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.022970292004174553,
+48,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.4703753330031759,
+48,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.04445850000047358,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.009525959001621231,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.009535958000924438,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.00899175000085961,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.01419187500141561,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.009108375001233071,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009003999999549706,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.008981332997791469,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.009244415996363387,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+48,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.009042749996297061,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.021293917001457885,
+49,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.17117616700124927,
+49,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.17486208400077885,
+49,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.023311250006372575,
+49,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.015595541000948288,
+49,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63944,0.020466292000492103,
+49,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.015298708000045735,
+49,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.016019875001802575,
+49,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.015411959000630304,
+49,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.10806749999755993,
+49,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63932,0.15169924999645445,
+49,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.012982874999579508,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.012546000005386304,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.01169987500179559,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.01253066700155614,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.01107833300193306,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.011696417001076043,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.009943541997927241,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.009740417001012247,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.012307833996601403,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+49,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.010426416003610939,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,open_round,0x280b23F871E8679970CeC204Bc67d19840CEfeD0,True,33837,0.15020816600008402,
+50,submit,0x5F5622BaBB2c7cD60867Ca41aC86122Abb561449,True,81044,0.0684413749986561,
+50,submit,0xD597A7E5D9eee71843B25347f9091E42Db30C2D2,True,63944,0.0535463750056806,
+50,submit,0x100dD58b96152C9d99232920c97a7de1238d3043,True,63944,0.041655499997432344,
+50,submit,0xE8dFC1532693FF0AeFe7BEE264289806deAB3Fe3,True,63944,0.0550445410044631,
+50,submit,0x865cF0101F6E34D47a9A4EEB0d39a5dC8fAEd566,True,63932,0.042665082997700665,
+50,submit,0xFae5D89c5b24B1Fb8B86ED9656558CD980d01C43,True,63944,0.018532750000304077,
+50,submit,0x50FC8E8d9b5E9D3DF14919c1Df634b0F2311538A,True,63944,0.015499749999435153,
+50,submit,0x1848543e04A38dF7dEEf7Dfd346eFFb4f059a849,True,63944,0.015642916994693223,
+50,submit,0x80B8494D411e67c830C34c72B2aadf4D405AbDf0,True,63944,0.01543212500109803,
+50,submit,0x3961e9553D9E7aae3B6b497F92966a46D467C823,True,63944,0.015645041996322107,
+50,sybil_submit,0xd62Dc0f62c5c3b98c75ce130E78A5Bdc0021daD8,False,0,0.0090706670016516,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0xba2Ef8C82FdF88ac9ca4163b7cAb1A0628d6b936,False,0,0.008984332998807076,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0xE15B6c968d11723E5454894946DCF78E9eF18D42,False,0,0.011486625000543427,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0xb65aD69852c853f323e5EEF1bf8a1Fb4C77E4765,False,0,0.03408987500006333,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0x1ac9A50e9AaBadBede678a65D32F7cf58F2c1d85,False,0,0.034133333996578585,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0x7233f2a928ED28AFb4A323BeCCE6F59712233A77,False,0,0.05774508399917977,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0x88709c5A505d024368144D0Aa5e142ce238962cf,False,0,0.021669124995241873,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0x0d3C1E9bb0DfDf2ebe674f3ee0C00E944C53FDAb,False,0,0.029954667006677482,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0x62953a71c4d29c602F88c456e91a5f7Eecf7fcDE,False,0,0.04466991699882783,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"
+50,sybil_submit,0x4d24dBC55231CEAF86b87F6cA71167bd94577936,False,0,0.01162583299446851,"(""execution reverted: Error: VM Exception while processing transaction: reverted with reason string 'access denied: no valid credential'"", {'message': ""Error: V"

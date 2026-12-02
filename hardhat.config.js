@@ -4,10 +4,10 @@ require("@nomicfoundation/hardhat-toolbox");
 module.exports = {
   solidity: "0.8.24",
   networks: {
-    // 200 contas: cada execução paralela de run_all.py usa um bloco próprio (--account_offset)
+    // 400 contas: cada execução paralela usa um bloco próprio de 30 (--account_offset; run_r1.py)
     hardhat: {
       chainId: 31337,
-      accounts: { count: 200, accountsBalance: "1000000000000000000000000" },
+      accounts: { count: 400, accountsBalance: "1000000000000000000000000" },
     },
   },
 };

@@ -13,6 +13,8 @@ authors:
     affiliation: "Federal Institute of Education, Science, and Technology of Rio Grande do Norte (IFRN)"
 license: MIT
 repository-code: "https://github.com/rodrigoronner/TBFL-EHR-Framework"
+version: "3.0"
+date-released: "2026-12-02"
 doi: "10.5281/zenodo.23835125"
 preferred-citation:
   type: article

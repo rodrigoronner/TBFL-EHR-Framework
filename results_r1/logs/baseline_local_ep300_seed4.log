@@ -1,0 +1,10 @@
+[local_ep300_seed4] client 0: local AUC=0.7993 global AUC=0.8567
+[local_ep300_seed4] client 1: local AUC=0.8450 global AUC=0.8441
+[local_ep300_seed4] client 2: local AUC=0.8049 global AUC=0.8102
+[local_ep300_seed4] client 3: local AUC=0.8362 global AUC=0.8553
+[local_ep300_seed4] client 4: local AUC=0.8043 global AUC=0.8199
+[local_ep300_seed4] client 5: local AUC=0.8524 global AUC=0.8546
+[local_ep300_seed4] client 6: local AUC=0.8473 global AUC=0.8305
+[local_ep300_seed4] client 7: local AUC=0.7933 global AUC=0.8748
+[local_ep300_seed4] client 8: local AUC=0.8355 global AUC=0.8575
+[local_ep300_seed4] client 9: local AUC=0.8107 global AUC=0.7960

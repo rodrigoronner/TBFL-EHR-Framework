@@ -1,0 +1,5 @@
+[krum_S10_div0.3_seed4] R10: AUC=0.8890 AUPRC=0.1755 Rec=0.808 Prec=0.086 agg=20
+[krum_S10_div0.3_seed4] R20: AUC=0.8896 AUPRC=0.1912 Rec=0.746 Prec=0.101 agg=20
+[krum_S10_div0.3_seed4] R30: AUC=0.8855 AUPRC=0.1799 Rec=0.718 Prec=0.103 agg=20
+[krum_S10_div0.3_seed4] R40: AUC=0.8937 AUPRC=0.1962 Rec=0.804 Prec=0.092 agg=20
+[krum_S10_div0.3_seed4] R50: AUC=0.8881 AUPRC=0.1879 Rec=0.804 Prec=0.086 agg=20

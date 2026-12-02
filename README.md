@@ -4,6 +4,8 @@ This repository holds the code, smart contracts and experiment logs for *"Trustw
 
 In TBFL, a hospital may contribute model updates to a federation only if it holds a credential issued by an accountable authority. The admission check runs in a smart-contract registry on an Ethereum-compatible ledger, before any update reaches the aggregator. The experiments compare this identity gate with unprotected FedAvg and with the Byzantine-robust aggregators coordinate-wise Median, Trimmed Mean and Krum, under coordinated Sybil attacks on MIMIC-IV in-hospital mortality prediction with 10 non-IID clients.
 
+> **Version 3.0 (PPNA revision 1).** The revised manuscript uses the round-bound registry `FLRegistryRound`, a patient-level partition, FedAvg weights before resampling, five seeds in every condition, matched-budget baselines, calibration, insider-weight and ALIE/IPM experiments, a 10–100-client registry benchmark and a PKI/append-only-log baseline. Its runs are in `results_r1/` and its figures come from `experiments/make_figures_r1.py`. `results/` and `make_figures.py` reproduce the first PPNA submission (v2.1).
+>
 > **Version note.** Tag `v1.0-jsupercomputing` marks the code that accompanied the first manuscript version and arXiv:2602.02629v1. Several results reported in that version were produced by illustrative scripts rather than recorded runs. They are superseded by the experiments in `experiments/` and `results/`. Patient-level files derived from MIMIC-IV have been removed from the entire git history.
 
 ## In plain language
@@ -29,7 +31,9 @@ In TBFL, a hospital may contribute model updates to a federation only if it hold
 
 ```
 contracts/      Solidity registries
-  FLRegistry.sol          minimal issuer-controlled allowlist (used in all FL experiments)
+  FLRegistryRound.sol     round-bound registry used in v3.0: EIP-712 credentials keyed by institution,
+                          nonces, one active address per institution, one commitment per (round, institution)
+  FLRegistry.sol          minimal issuer-controlled allowlist (FL experiments of v2.x)
   FLRegistryEvents.sol    same allowlist with indexed audit events
   FLRegistryZK.sol        EIP-712 signed credentials verified on-chain (expiry, revocation)
                           + Groth16 Merkle-membership path for anonymous submission
@@ -39,7 +43,9 @@ src/            DID/VC/ZK demo (did:ethr identities, EIP-712 credential issuance
 sql/            cohort definition used to build the dataset from MIMIC-IV
 data/           empty: MIMIC-IV files are generated locally, never versioned
 experiments/    federated learning, attacks, baselines, gas benchmark, figures
-results/        per-run CSV logs (metrics per round, every on-chain transaction)
+results_r1/     v3.0 runs: per-round metrics, calibration, every on-chain transaction, benchmarks,
+                testnet logs, PKI baseline, report_r1.json (all numbers in the revised paper)
+results/        v2.x runs (first PPNA submission)
 figures/        figures generated from results/
 ```
 
@@ -79,6 +85,16 @@ figures/        figures generated from results/
    python make_figures.py                    # figures/ + figures/report.json
    ```
 
+   For v3.0 (revised manuscript), start the node with 400 accounts and run the resumable grid instead (475 jobs, about 34 h with 10 workers):
+
+   ```bash
+   bash run_r1.sh                            # grid -> results_r1/ (skips finished runs)
+   python bench_registry_r1.py               # 10-100 concurrent clients
+   python pki_baseline.py --chain            # PKI + append-only log vs. registry
+   python analyze_r1.py                      # results_r1/report_r1.json (paired 95% CIs)
+   python make_figures_r1.py                 # figures used in the revised paper
+   ```
+
 A single run looks like this:
 
 ```bash
@@ -91,7 +107,14 @@ python run_experiment.py --agg tbfl --sybils 5 --seed 0 --rounds 50
 
 ## Public testnet deployments
 
-The allowlist (`FLRegistry`) and signed-credential (`FLRegistryZK`) registries were deployed on two public test networks in October 2026. Every deployment, authorisation, admitted commitment, `ModelUpdated` event and revocation can be inspected on the block explorers. Rejected attack attempts revert during gas estimation and are never mined, so they appear only in `results/testnet_*.csv`.
+**v3.0.** `FLRegistryRound` was deployed on 30 November 2026; `testnet_bench_r1.py` checks every attack case against the revert message of the rule under test (logs in `results_r1/testnet_r1_*`).
+
+| Network | Registry | Contract |
+|---|---|---|
+| Arbitrum Sepolia | `FLRegistryRound` | [`0x97a088FccebDbd190723b908Bbdb41496aeff891`](https://sepolia.arbiscan.io/address/0x97a088FccebDbd190723b908Bbdb41496aeff891) |
+| Ethereum Sepolia | `FLRegistryRound` | [`0xB4f1377012d73e1316668263EFB42F3B5bBFd919`](https://sepolia.etherscan.io/address/0xB4f1377012d73e1316668263EFB42F3B5bBFd919) |
+
+**v2.x.** The allowlist (`FLRegistry`) and signed-credential (`FLRegistryZK`) registries were deployed on two public test networks in October 2026. Every deployment, authorisation, admitted commitment, `ModelUpdated` event and revocation can be inspected on the block explorers. Rejected attack attempts revert during gas estimation and are never mined, so they appear only in `results/testnet_*.csv`.
 
 | Network | Registry | Contract |
 |---|---|---|
@@ -117,7 +140,7 @@ cd experiments && python verify_deployments.py
 |---|---|
 | Data | MIMIC-IV v3.1: all 546,028 adult admissions, in-hospital mortality 2.16% |
 | Features | 7 raw variables → 32 inputs (one-hot) |
-| Federation | 10 clients, label-Dirichlet partition (α = 0.5), per-client 80/20 stratified split |
+| Federation | 10 clients, label-Dirichlet partition (α = 0.5); v3.0: by patient, per-client 80/20 patient split with 10% of training patients for validation, FedAvg weights before resampling, 5 seeds |
 | Imbalance | SMOTETomek on each client's **training** split only; test sets keep the real prevalence |
 | Model | MLP 32-64-32-1, FedProx (μ = 0.01), SGD (lr 0.01, momentum 0.9), E = 3, B = 32 |
 | Attack | From round 10, S ∈ {2, 5, 10, 15} Sybils send the same N(0, I) vector and claim the mean client size; adaptive variant adds per-Sybil noise (σ = 1) |
@@ -127,10 +150,10 @@ cd experiments && python verify_deployments.py
 ## Known limitations
 
 - **Simulated federation.** The 10 clients are a statistical partition of one hospital's records, not independent institutions.
-- **Repeated patients.** The unit is the admission (223,452 patients account for the 546,028 admissions), so a patient can appear in both training and test data. `run_baselines.py --mode central_pat` quantifies the effect with a patient-level split.
+- **Repeated patients.** Fixed in v3.0: every partition and split is made by patient. In v2.x the unit was the admission, so a patient could appear in both training and test data.
 - **Discharge-time features.** `num_diagnoses` and `num_procedures` are only complete at discharge, so the task is retrospective risk stratification, not early warning.
-- **Local chain only.** Latency was measured on a local automining node and excludes block production on a real network. Costs are extrapolated from measured gas.
-- **Per-submission round counter.** In the registries, `currentTask.round` increments on every accepted submission, not once per FL round. The FL round is tracked off-chain. In `FLRegistryZK`, the ZK `externalNullifier` is therefore bound to that counter.
+- **Local chain for training.** Federated runs use a local node; public test networks were used for the admission benchmark only. Mainnet costs are extrapolated from measured gas.
+- **Per-submission round counter (v2.x only).** In `FLRegistry`/`FLRegistryZK`, `currentTask.round` increments on every accepted submission; `FLRegistryRound` (v3.0) has explicit rounds opened by the coordinator.
 - **Insider attacks.** The identity gate does not defend against credentialed insiders that poison their own updates.
 
 ## How to cite
@@ -154,7 +177,8 @@ If you use this work, please cite the paper:
 
 To cite the code and run logs themselves, use the Zenodo archive:
 
-- **v2.1 (version used in the current manuscript):** [10.5281/zenodo.23836753](https://doi.org/10.5281/zenodo.23836753)
+- **v3.0 (version used in the revised manuscript, PPNA revision 1):** see the latest version of the Zenodo record below
+- **v2.1 (first PPNA submission):** [10.5281/zenodo.23836753](https://doi.org/10.5281/zenodo.23836753)
 - **All versions (concept DOI, resolves to the latest release):** [10.5281/zenodo.23835125](https://doi.org/10.5281/zenodo.23835125)
 
 Citation metadata is in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button reads it.

@@ -177,7 +177,7 @@ If you use this work, please cite the paper:
 
 To cite the code and run logs themselves, use the Zenodo archive:
 
-- **v3.0 (version used in the revised manuscript, PPNA revision 1):** see the latest version of the Zenodo record below
+- **v3.0 (version used in the revised manuscript, PPNA revision 1):** [10.5281/zenodo.24747226](https://doi.org/10.5281/zenodo.24747226)
 - **v2.1 (first PPNA submission):** [10.5281/zenodo.23836753](https://doi.org/10.5281/zenodo.23836753)
 - **All versions (concept DOI, resolves to the latest release):** [10.5281/zenodo.23835125](https://doi.org/10.5281/zenodo.23835125)
 
